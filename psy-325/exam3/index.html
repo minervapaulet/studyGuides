@@ -9,7 +9,7 @@
 /* VOICE: calm, clinical, study-binder plain. IDEA: a tabbed course binder with sticky-note boxes.
    PICTURE: per-chapter diagrams (continuum, stage timelines, theory map). COLOUR: deep teal band, coral accent, green/orange note boxes.
    TYPE: Plus Jakarta Sans throughout. LAYOUT: sticky tab row, one column of cards, 2-col grid on wide screens. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16191d,#e9ecef);--mute:light-dark(#5b6470,#a3acb6);--card:light-dark(#f4f6f7,#1b1f24);--line:light-dark(#dde2e6,#2c323a);--teal:light-dark(#0b5d63,#3fb3ba);--band:light-dark(#0b5d63,#0d3e42);--coral:light-dark(#c2410c,#ff8a5c);--gbg:light-dark(#e8f5ec,#16301f);--gln:light-dark(#2f9e44,#58c770);--obg:light-dark(#fff1e3,#3a2614);--oln:light-dark(#e8590c,#ff922b);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16191d,#e9ecef);--mute:light-dark(#5b6470,#a3acb6);--card:light-dark(#f4f6f7,#1b1f24);--line:light-dark(#dde2e6,#2c323a);--teal:light-dark(#0b5d63,#3fb3ba);--band:light-dark(#0b5d63,#0d3e42);--coral:light-dark(#c2410c,#ff8a5c);--gbg:light-dark(#e8f5ec,#16301f);--gln:light-dark(#2f9e44,#58c770);--obg:light-dark(#fff1e3,#3a2614);--oln:light-dark(#e8590c,#ff922b);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
@@ -605,7 +605,7 @@ const V=[['overview','Overview'],['topics','Exam topics'],['review','Review'],['
 const nav=document.getElementById('nav');
 nav.innerHTML=V.map(([id,t])=>`<a href="#${id}" data-v="${id}">${t}</a>`).join('');
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-function show(){let h=location.hash.slice(1);if(!V.some(v=>v[0]==h))h=ls.get('p325view','overview');if(!V.some(v=>v[0]==h))h='overview';
+function show(){let h=location.hash.slice(1);if(!V.some(v=>v[0]==h))h='overview';
 document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==h));nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.v==h));ls.set('p325view',h);const a=nav.querySelector('a.on');if(a)a.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0)}
 addEventListener('hashchange',show);show();
 
