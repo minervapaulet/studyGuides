@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PSY 325 Exam 3 Guide</title>
+<meta name="claude:search" content="Interactive study guide for a human sexuality course's Unit 3 exam covering chapters 14 to 20. Tabs per chapter with slide-by-slide notes, diagrams, flags and tap-to-reveal practice, plus a tap-to-answer homework question bank that tracks missed questions. Works like a course review binder or flashcard deck.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clinical, study-binder plain. IDEA: a tabbed course binder with sticky-note boxes.
+   PICTURE: per-chapter diagrams (continuum, stage timelines, theory map). COLOUR: deep teal band, coral accent, green/orange note boxes.
+   TYPE: Plus Jakarta Sans throughout. LAYOUT: sticky tab row, one column of cards, 2-col grid on wide screens. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#16191d,#e9ecef);--mute:light-dark(#5b6470,#a3acb6);--card:light-dark(#f4f6f7,#1b1f24);--line:light-dark(#dde2e6,#2c323a);--teal:light-dark(#0b5d63,#3fb3ba);--band:light-dark(#0b5d63,#0d3e42);--coral:light-dark(#c2410c,#ff8a5c);--gbg:light-dark(#e8f5ec,#16301f);--gln:light-dark(#2f9e44,#58c770);--obg:light-dark(#fff1e3,#3a2614);--oln:light-dark(#e8590c,#ff922b);--ok:light-dark(#2b8a3e,#69db7c);--bad:light-dark(#c92a2a,#ff8787)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:clamp(26px,4vw,36px)}h3{font-size:20px;margin-top:1.2em}
+a{color:var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<style>
+header{background:var(--band);color:#fff;padding:22px max(5vw,16px) 16px}
+header h1{font-size:clamp(28px,5vw,44px);margin:0}
+header p{margin:.3em 0 0;opacity:.85;max-width:70ch}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:9px 13px;border-radius:999px;border:1px solid var(--line);font-size:15px;min-height:40px}
+nav a.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+main{max-width:1000px;margin:0 auto;padding:22px max(4vw,14px) 60px}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card h4{margin:0 0 .3em;font-size:17px}
+.s{font-size:13px;color:var(--mute);font-weight:700;white-space:nowrap}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.grid .card{margin:0}
+.an{background:var(--gbg);border-left:5px solid var(--gln);border-radius:10px;padding:10px 14px;margin:10px 0}
+.an::before{content:"Think of it like this: ";font-weight:700}
+.fl{background:var(--obg);border-left:5px solid var(--oln);border-radius:10px;padding:10px 14px;margin:10px 0}
+.fl::before{content:"Ask the professor: ";font-weight:700;color:var(--oln)}
+.out{background:var(--obg);border:2px dashed var(--oln);border-radius:10px;padding:10px 14px;margin:10px 0}
+.out::before{content:"Outside the class materials. ";font-weight:700;color:var(--oln)}
+.hw{border-left:5px solid var(--teal);background:var(--card);border-radius:10px;padding:10px 14px;margin:10px 0}
+.hw::before{content:"From the homework: ";font-weight:700;color:var(--teal)}
+.bk{border-left:5px solid var(--coral);background:var(--card);border-radius:10px;padding:10px 14px;margin:10px 0}
+.bk::before{content:"From the eBook: ";font-weight:700;color:var(--coral)}
+.cl{border-left:5px solid #7048e8;background:var(--card);border-radius:10px;padding:10px 14px;margin:10px 0}
+.cl::before{content:"From the review class: ";font-weight:700;color:#7048e8}
+:root[data-theme=dark] .cl::before{color:#b197fc}
+ul{padding-left:1.2em;margin:.3em 0}li{margin:.15em 0}
+details{border:1px solid var(--line);border-radius:10px;margin:8px 0;background:var(--bg)}
+summary{cursor:pointer;padding:12px 14px;font-weight:700;min-height:44px}
+details>div{padding:0 14px 12px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute)}
+.fig{margin:12px 0}.fig svg{width:100%;height:auto;display:block}
+.tag{display:inline-block;font-size:12.5px;padding:1px 8px;border-radius:999px;background:var(--line);margin:0 4px 2px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mute);font-size:12px}.stack td:empty{display:none}}
+</style>
+<header><h1>Human Sexuality: Exam 3 guide</h1><p>Interactive study guide covering Chapters 14–20, from the class slides and homework. Anything from outside them is in a dashed orange box.</p></header>
+<nav id="nav"></nav>
+<main>
+
+<section class="view" id="overview">
+<style>.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:12px 0}.kpi div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}.kpi b{display:block;font:800 30px/1 "Plus Jakarta Sans",sans-serif;color:var(--teal)}</style>
+<h2>Overview</h2>
+<div class="kpi"><div><b>7</b>chapters (14–20)</div><div><b>12</b>study-guide topics</div><div><b>≈160</b>HW questions in the bank</div></div>
+
+<h3>Homework map</h3>
+<table class="stack"><thead><tr><th>Chapter</th><th>HW</th></tr></thead><tbody id="hwmap"></tbody></table>
+<h3>What the professor said in the review class</h3>
+<div class="cl">If you know everything on the study guide, you should be fine. The exam is <b>80 minutes</b>, same format as before, and covers the whole book for these chapters.
+<ul><li><b>Ch 19 and 20 are light</b>: probably one question on <b>Title IX</b> and maybe one on <b>sodomy</b>.</li>
+<li><b>Theories of rape</b>: the four on the exam are victim-precipitated, psychopathology, feminist and <b>social disorganization</b>. The "sociological / sexual citizenship" theory is <b>not</b> on the exam.</li>
+<li><b>STIs</b>: know the big ones (chlamydia, gonorrhea, herpes, HPV, HIV, crabs), whether each is viral, bacterial, fungal or parasitic, and the <b>stages of syphilis</b>. You <b>don't</b> need the names of specific antibiotics. <b>Candida</b> (yeast) will be on the test.</li>
+<li><b>Paraphilias</b>: zoophilia <b>will</b> be tested; sexsomnia will <b>not</b>.</li></ul>
+Kahoot questions from that class are in the <a href="#kahoot">Kahoot</a> tab.</div>
+<h3>How to read this guide</h3>
+<ul><li><b>Bold text</b> = the key term, number or name most likely to be the answer on a multiple-choice question. Skim just the bold to review fast.</li><li><span class="s">14-3</span> = the chapter and slide number the fact came from.</li></ul>
+<div class="an">Green boxes are analogies that make a concept easier to remember.</div>
+<div class="fl">Orange boxes flag slide errors, typos or unclear points worth checking.</div>
+<div class="out">Dashed orange boxes are info that isn't in the class slides or homework.</div>
+<div class="hw">Teal boxes are facts that come from the HW rather than the slides.</div>
+<div class="bk">Coral boxes are facts from the course eBook (textbook) that the slides leave out.</div>
+<div class="cl">Purple boxes are what the professor said in the last review class before the exam. They win over everything else.</div>
+<h3>How to use this</h3>
+<ol><li>Start with <a href="#topics">Exam topics</a>. It has the 12 things the professor listed, each answered.</li><li>Go chapter by chapter, then open the <b>Try it</b> questions at the bottom of each tab.</li><li>Finish with the <a href="#review">Review</a> tab. It has every HW question as a tap-to-answer card. Your wrong taps are saved on your device so you can redo them.</li></ol>
+
+</section>
+
+<section class="view" id="topics">
+<h2>The 12 exam topics</h2>
+<p>These are straight from the Canvas Exam 3 Study Guide page. Each one has an answer and where it came from.</p>
+<details open><summary>1. All STIs: viral, bacterial, fungal or parasitic, with symptoms and treatment (vaccines?)</summary><div>
+<p>The full sortable table and a drill are in <a href="#ch18">Ch 18</a>. Short version:</p>
+<ul><li><b>Bacterial (curable with antibiotics):</b> chlamydia, gonorrhea, syphilis</li><li><b>Viral (treatable, not curable, except HBV can clear):</b> HPV, genital herpes (HSV), HIV/AIDS, hepatitis B, Zika</li><li><b>Parasitic:</b> trichomoniasis (a protozoan), pubic lice ("crabs")</li><li><b>Vaccines on the slides:</b> HPV (Gardasil) and hepatitis B. Chlamydia and HIV vaccines are still being researched. Herpes has no vaccine yet.</li></ul>
+<div class="cl">Know the <b>big ones</b>: chlamydia, gonorrhea, herpes, HPV, HIV and crabs, and whether each is <b>viral, bacterial, fungal or parasitic</b>. Viral: genital and oral herpes (HSV-1 and 2), HPV (vaccine given <b>before</b> someone has sexual contact), HIV, which comes first and leads to AIDS by attacking <b>T cells</b> (lymphocytes, a kind of white blood cell). Bacterial: chlamydia (antibiotics), <b>gonorrhea (the oldest STI)</b>, syphilis. Definitely know the <b>4 stages of syphilis</b>. You <b>don't</b> need specific antibiotic names. <b>Candida</b> is on the test: "it's in your book".</div>
+<div class="card"><b>Remember:</b> Antibiotics cure <b>bacterial</b> STIs (chlamydia, gonorrhea, syphilis). They don't cure viral STIs. <span class="s">18-3, 18-21</span></div>
+<div class="bk"><b>Candida (yeast infection, moniliasis)</b>: a form of vaginitis caused by the <b>yeast fungus <i>Candida</i></b>, which is normally in the vagina. It overgrows when the balance (pH) is disturbed by long-term <b>birth control pills</b>, <b>menstruation</b>, <b>diabetes</b> or prediabetes, <b>pregnancy</b>, or long-term <b>antibiotics</b> (e.g., tetracycline). The book says it's <b>not an STI</b> (sex isn't how you get it), but intercourse can make it worse. <b>Symptom</b>: thick, white, <b>curdlike discharge</b> and extreme itching. <b>Treatment</b>: miconazole or clotrimazole (over the counter), or fluconazole (single-dose prescription). A pregnant woman can pass it to her baby at birth as <b>thrush</b>; thrush can also come from oral-genital sex. <span class="s">eBook p. 435–436</span></div>
+<div class="fl">The professor grouped Candida with the STIs as the "fungal" one, but the eBook says vaginitis infections like Candida are <b>not</b> STIs. If a question asks what causes it, the answer is a yeast fungus. Calling trich and lice "parasitic" is standard labeling.</div></div></details>
+<details><summary>2. Which is the oldest STI?</summary><div><p><b>Gonorrhea</b> ("the clap", "the drip").</p><div class="cl">Confirmed: gonorrhea "happens to be the oldest STI".</div><div class="bk">Historical records make gonorrhea the <b>oldest</b> sexual disease. Its symptoms show up in the Old Testament (Leviticus 15, about 3,500 years ago). Hippocrates blamed it on too much indulgence in the "pleasures of Venus", which is where the word <b>venereal</b> comes from. Neisser identified the bacterium, <i>Neisseria gonorrhoeae</i>, in 1879.</div></div></details>
+<details><summary>3. What is a paraphilia? Know the types.</summary><div><p><b>Paraphilia</b> = unusual, unconventional sexual behavior. <b>Paraphilic disorder</b> = a paraphilia that causes distress or impairment, or harms self or others <span class="s">14-3</span>. The list of types is in <a href="#ch14">Ch 14</a>.</p><div class="bk">DSM-5-TR recognizes <b>eight</b> specific paraphilias: <b>fetishism, transvestism, sexual sadism, sexual masochism, voyeurism, frotteurism, exhibitionism and pedophilia</b> (pedophilia is covered in Ch 15). <span class="s">eBook p. 326</span></div>
+<div class="cl">What makes it a paraphilia: the person <b>depends</b> on it to function sexually, has <b>pervasive thoughts</b> about it that get in the way of daily life, or it <b>violates others' rights</b> (like pedophilia). The major DSM ones gone over in class: <b>voyeurism</b> (watching an unknowing person), <b>exhibitionism</b> (exposing genitals to an unsuspecting stranger, often to shock), <b>frotteurism</b> (rubbing against a nonconsenting person in crowded places; can also count as sexual assault), <b>pedophilia</b>, <b>fetishistic disorder</b>, <b>sadism</b> (gets pleasure from <i>giving</i> pain or humiliation) and <b>masochism</b> (from <i>receiving</i> it), and <b>transvestic disorder</b> (mainly diagnosed in straight men aroused by wearing women's clothing). <b>Zoophilia will be tested.</b> Sexsomnia won't (it can be a side effect of the sleep drug Ambien).</div></div></details>
+<details><summary>4. Definition of rape and types of rape (statutory, marital)</summary><div><ul><li><b>Rape</b>: nonconsensual oral, anal or vaginal penetration obtained by force, by threat of bodily harm, or when the victim can't consent (drunk, unconscious, high) <span class="s">15-2</span>. The legal wording is "penetration, no matter how slight…" <span class="s">20-2</span>.</li><li><b>Statutory rape</b>: carnal knowledge of a juvenile. Every state has a law against it <span class="s">20-2</span>.</li><li><b>Marital rape</b>: rape by a current or former spouse. 13% of married women report it, and the trauma is no less severe <span class="s">15-9</span>.</li><li><span class="cl" style="display:block">Know the <b>umbrella definition</b> above. New Jersey law calls it <b>sexual assault</b> or <b>aggravated sexual assault</b>. <b>Consent can be withdrawn at any time</b>, so it can become rape during the act.</span></li><li>Other kinds on the slides: <b>date rape</b> (78% of college rapes are by someone the victim knows) <span class="s">15-7</span>, <b>prison rape</b> <span class="s">15-18</span>, <b>men as victims</b> <span class="s">15-17</span>.</li></ul></div></details>
+<details><summary>5. Definition of incest</summary><div><p>Sexual contact between <b>blood relatives</b>, often extended to non-blood relatives like stepfather and stepdaughter. Sibling incest is probably the most common form <span class="s">15-26</span>. Every state has a law against it <span class="s">20-2</span>.</p><div class="bk">Across cultures, incest is the <b>most strictly prohibited</b> type of sexual contact, with extramarital sex second. <span class="s">eBook p. 10</span></div><div class="bk">Every state has incest laws, covering a parent, sibling, grandparent, aunt or uncle, and usually stepparents and stepsiblings too. Most prosecutions involve children and adult relatives. The near-universal taboo is meant to keep the <b>home a place free of sexual pressure</b> for children, and incest laws also aim to prevent the <b>genetic problems of inbreeding</b>. <span class="s">eBook p. 465–466</span></div><div class="hw">"Jim forcing his stepsister to perform oral sex" is <b>incest</b>, not "rape", because step-relations count.</div></div></details>
+<details><summary>6. Theories of rape</summary><div><table class="stack"><thead><tr><th>Theory</th><th>Main idea</th></tr></thead><tbody>
+<tr><td><b>Victim-precipitated</b></td><td>Rape is always caused by the woman "asking for it", so it's her fault (blames the victim)</td></tr>
+<tr><td><b>Psychopathology of rapists</b></td><td>Rape is committed by a psychologically disturbed man; his deviance causes it</td></tr>
+<tr><td><b>Feminist</b></td><td>Rapists are a product of gender-role socialization. Sometimes men use sex to show power over women, sometimes they use power to get sex. Points to the eroticization of violence. Gender inequality is both the cause and the result of rape</td></tr>
+<tr><td><b>Sociological</b> (eBook) / <b>Social disorganization</b> (slide)</td><td>eBook: <b>sexual citizenship</b> (your right to sexual self-determination, and the same right in others) and <b>sexual geographies</b> (who controls the space, e.g. frat houses). Slide: rape rises when a community's social organization breaks down</td></tr>
+</tbody></table>
+<div class="cl">The four on the exam are <b>victim-precipitated, psychopathology, feminist and social disorganization</b> (if society breaks down and loses its rules, rape rises). The eBook's <b>sociological / sexual citizenship</b> theory is <b>not on the exam</b>. Feminist theory: society is unequal and treats women as less than men, so rape is about <b>power and control</b>, men dominating women.</div>
+<p class="s">Diagram and sorter in <a href="#ch15">Ch 15</a>. Sources: slide 15-11, eBook p. 344.</p></div></details>
+<details><summary>7. Different types of female and male prostitutes</summary><div>
+<div class="cl">Know the difference between a <b>streetwalker</b> (out on the street soliciting, most visible, more danger) and a <b>call girl</b> (works from her own residence by appointment, controls her own money, a different social class). For men it's the same split: a <b>hustler</b> is the male streetwalker (lower status, on the street), and a <b>gigolo</b> is basically the male call girl.</div>
+<h4 style="margin:.6em 0 .2em;font-size:18px">Female sex workers</h4><p>Ranked from highest status (most money and control) to lowest (most risk):</p>
+<table class="stack"><thead><tr><th>Rank</th><th>Type</th><th>What it is</th></tr></thead><tbody>
+<tr><td>1 (top)</td><td><b>Call girl</b></td><td>Works from her own place, middle class, upscale clients</td></tr>
+<tr><td>2</td><td><b>In-call service / brothel</b></td><td>Clients come to her, in shifts, paid hourly; a madam takes a cut</td></tr>
+<tr><td>3</td><td><b>Massage parlor</b></td><td>Some legit massage; high-end to low-end places</td></tr>
+<tr><td>4</td><td><b>Out-call / escort</b></td><td>She goes to the client, so she can't control the setting</td></tr>
+<tr><td>5 (bottom)</td><td><b>Streetwalker</b></td><td>Most visible; pimps, disease, violence, most arrests</td></tr>
+</tbody></table>
+<p>Also: <b>strip club dancers</b> (high-end to low-end clubs) and <b>camgirls</b> (paid webcam shows).</p>
+<h4 style="margin:1em 0 .2em;font-size:18px">Male sex workers</h4>
+<p><b>Serving women:</b></p>
+<table class="stack"><thead><tr><th>Type</th><th>What it is</th></tr></thead><tbody>
+<tr><td><b>Gigolo</b></td><td>Ongoing companionship and sex for one woman at a time, for money. Three kinds: <b>"Golden Boy"</b> (pampered playboy kept by a very rich woman), <b>"Lap Dog"</b> (a series of marriages of convenience), <b>"Toy Boy"</b> or stud (companion for a limited time)</td></tr>
+<tr><td>Massage parlor / escort</td><td>Same conditions as women. They <b>almost never work the street</b>, because women are taught to let the man take the initiative (gender-role socialization)</td></tr>
+</tbody></table>
+<p><b>Serving men</b> (four settings):</p>
+<table class="stack"><thead><tr><th>Setting</th><th>What it is</th></tr></thead><tbody>
+<tr><td><b>Outdoor workers = hustlers</b></td><td>Often young and identify as heterosexual. Pick up pedestrians and drivers. Low overhead, but face assault and stigma like female streetwalkers</td></tr>
+<tr><td><b>Bar workers</b></td><td>Work in gay spaces (gyms, bars, clubs, hotels). Less stigma than outdoor workers. Usually part-time</td></tr>
+<tr><td><b>Brothel workers</b></td><td>A minority. In-call work with fixed prices; management keeps much of the fee. Clients may be mostly women</td></tr>
+<tr><td><b>Escorts / "call boys"</b></td><td>The <b>largest group</b>, the male version of the call girl. Often gay or bisexual. In-call and out-call, middle- and upper-class male clients, high pay</td></tr>
+</tbody></table>
+<div class="bk">Men with male clients face a stigma other sex workers don't, because it challenges their masculine identity. In a San Francisco study of teen boys, <b>87%</b> did sex work for <b>money</b>. Most had left home at 15–16 because of family conflict, and most used drugs while working. <span class="s">eBook p. 377–378</span></div>
+<p class="s">Slides 16-3 to 16-8, 16-19. See the ladder diagram in <a href="#ch16">Ch 16</a>.</p></div></details>
+<details><summary>8. Definition of fornication</summary><div><p>Sex by unmarried people, or more generally any immoral sexual behavior <span class="s">19-12</span>. In law: sex between two unmarried people, which is likely to lead to out-of-wedlock births <span class="s">20-3</span>.</p><div class="hw">Fornication laws were meant to prevent births to couples who hadn't married, or to single moms.</div><div class="cl">Sex with someone you're not married to. Considered a sin in Christian culture.</div></div></details>
+<details><summary>9. What is equal protection?</summary><div><div class="cl"><b>Equal protection</b> = laws that say people must be treated <b>fairly and equally</b> regardless of sexual orientation, sex or gender identity. They protect the sexual health and sexual rights of everyone under the law. Examples: <b>Title IX</b> (the one that protects you as students), rape laws, <b>VAWA</b> (Violence Against Women Act).</div>
+<div class="bk"><b>Equal protection of the law</b> is guaranteed by the U.S. Constitution in the <b>14th Amendment</b> (and the 5th). The 14th was passed after the Civil War to guarantee citizenship rights to people who had been enslaved. If a law or government action <b>disadvantages a group</b>, it probably violates equal protection and can be challenged in court. It has been used to challenge laws that discriminate against gays, lesbians and sex workers, and it was the basis for legalizing same-sex marriage in <b><i>Obergefell v. Hodges</i> (2015)</b>. (<i>Bostock v. Clayton County</i>, banning job discrimination against LGBT people, used Title VII instead.) <i>U.S. v. Skrmetti</i> (2025) challenged Tennessee's ban on gender-affirming care for trans youth on equal-protection grounds, but the Supreme Court upheld the ban. <span class="s">eBook p. 474–475</span></div></div></details>
+<details><summary>10. What is sensate focus?</summary><div><p>A behavior-therapy exercise that removes the <b>goal-oriented attitude</b> toward sex <span class="s">17-24</span>.</p><div class="bk">How it works: the couple is <b>forbidden to have intercourse</b> until the therapist allows it. One partner is the <b>"toucher"</b> and the other the <b>"receiver"</b>, who says what feels best, and then they <b>switch roles</b>. At first no touching of genitals or breasts; those come later, step by step. It builds communication and trains people to focus on their own sensations instead of <b>spectatoring</b> or <b>cognitive interference</b>. <span class="s">eBook p. 406</span></div><div class="cl">Partners take turns slowly touching each other; <b>sex and orgasm are off-limits</b> so the person can relax. It works like exposure or behavior therapy: building up step by step so the person learns <b>control</b> (for example, someone who reaches orgasm too quickly).</div></div></details>
+<details><summary>11. Classical and operant conditioning</summary><div><div class="bk">Fetishes come from <b>classical conditioning</b>: the object gets paired with sexual arousal and orgasm until it causes arousal on its own, sometimes after just one experience (e.g., a boy aroused by a shoe that touched him). <span class="s">eBook p. 328</span></div><div class="bk"><b>Classical conditioning</b> example: Nadia's boyfriend always wears Erotik cologne. Sexual touching (the <b>unconditioned stimulus, US</b>) causes arousal (the <b>unconditioned response, UR</b>). Paired again and again with the touching, the cologne (the <b>conditioned stimulus, CS</b>) ends up causing arousal on its own (the <b>conditioned response, CR</b>), even from a stranger in an elevator. A lab study conditioned men's arousal to a photo by pairing it with an erotic video; it works in women too. <b>Operant conditioning</b> (B. F. Skinner): a behavior followed by a <b>reward</b> (positive reinforcement) is repeated, and one followed by <b>punishment</b> becomes less frequent. Sex itself is a <b>primary reinforcer</b>. Example: painful intercourse from an infection makes sex less frequent. Three principles: (1) consequences work best when <b>immediate</b>, so a man keeps having unprotected sex because the reward is instant and gonorrhea's pain comes days later; (2) <b>punishment works less well than reward</b> and often just teaches people to be sneaky (a child punished for masturbating learns to lock the bathroom door); (3) learning theorists say behavior can be learned or changed at <b>any age</b>, unlike psychoanalysts. <b>Behavior modification</b> uses these principles. Example: <b>olfactory aversion therapy</b> pairs a problem behavior with a bad smell like ammonia. <span class="s">eBook p. 30–32</span></div>
+<p>The slides use "learning theory" and "conditioning" without defining them: a fetish is a <b>learned association</b> between an object and arousal <span class="s">14-7</span>, and S-M may come from conditioning, e.g. spanking <span class="s">14-13</span>. Behavior therapy is based on learning theory <span class="s">17-24</span>.</p><div class="cl"><b>Operant conditioning</b> (Skinner) = <b>reward and punishment</b>. A reward reinforces a behavior so it's repeated; punishment stops it. In sex: if sex is pleasurable and leads to orgasm, the person repeats it; if it's painful, sex may not happen. <b>Classical conditioning</b> (Pavlov's dogs) = <b>association</b>: pairing two things that don't usually go together until one reminds you of the other. In sex: music, candles or someone's perfume become linked with sex and start to remind you of it.</div></div></details>
+<details><summary>12. Definitions: fellatio, cunnilingus, tribadism, sodomy, analingus, incest</summary><div><p><b>Sodomy</b>: originally "crimes against nature". In modern law it means oral and anal intercourse, and these laws were struck down by the Supreme Court in 2003 <span class="s">20-3</span>. <b>Incest</b>: see #5. Fellatio is mentioned on 16-12 and 16-18 but not defined.</p><div class="cl"><b>Fellatio</b> = oral sex on the penis. <b>Tribadism</b> = slang "scissoring". <b>Sodomy</b> = <b>penetration of the anus</b> (for this class; oral penetration is fellatio). <b>Analingus</b> = oral-to-anus stimulation. Sodomy and analingus both involve the anus. Sodomy laws were mainly used to discriminate against gay men; <i>Lawrence v. Texas</i> (2003) struck them down.</div>
+<div class="fl">Slide 20-3 says sodomy laws covered oral <i>and</i> anal sex, but the professor said to treat sodomy as anal penetration on the exam.</div>
+<div class="bk"><b>Cunnilingus</b> = mouth stimulation of the female genitals. <span class="s">eBook p. 8</span></div></div></details>
+</section>
+
+<section class="view" id="review">
+<style>.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.btn{font:inherit;font-size:15px;padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;min-height:44px}.btn.on{background:var(--teal);color:#fff;border-color:var(--teal)}.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}.q p{margin:0 0 8px;font-weight:700}.ch{display:block;width:100%;text-align:left;font:inherit;padding:10px 12px;margin:6px 0;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}.ch.r{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 15%,var(--bg))}.ch.w{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--bg))}.why{font-size:14.5px;color:var(--mute);margin-top:6px}.prog{display:grid;gap:6px;margin:10px 0}.prog div{display:grid;grid-template-columns:4.5em 1fr 4.5em;gap:8px;align-items:center;font-size:14px}.prog i{display:block;height:10px;border-radius:5px;background:var(--line);overflow:hidden}.prog i b{display:block;height:100%;background:var(--teal)}</style>
+<h2>Review</h2>
+
+<h3>Homework question bank</h3>
+<p>Every HW question for Ch 14–20. The choices are shuffled. A wrong tap is saved as "missed" on this device.</p>
+<div class="prog" id="prog"></div>
+<p id="weak" class="s"></p>
+<div class="bar" id="filt"></div>
+<div class="bar"><button class="btn" id="onlyMiss">Show only ones I missed</button><button class="btn" id="reset">Reset my answers</button></div>
+<div id="bank"></div>
+</section>
+
+<section class="view" id="kahoot">
+<h2>Kahoot questions</h2>
+<p><b>13 Kahoot questions and solutions from class.</b> Tap a question to see the answer and where it comes from.</p>
+<details><summary>1. Which theoretical view holds that rape occurs more often when a community is in chaos?</summary><div><p><b>Social disorganization</b></p><p class="s"><span class="tag">Answered in class</span> 15-11</p></div></details><details><summary>2. Candida is caused by ___.</summary><div><p><b>The yeast fungus <i>Candida</i></b> (it overgrows when the vagina's balance is disturbed)</p><p class="s"><span class="tag">From the eBook / HW</span> eBook p. 435</p></div></details><details><summary>3. Alfred has anal intercourse with David. In legal terms, this is ___.</summary><div><p><b>Sodomy</b></p><p class="s"><span class="tag">Answered in class</span> 20-3, eBook p. 467</p></div></details><details><summary>4. Normal sexual behavior and abnormal sexual behavior are ___.</summary><div><p><b>Points on one continuum, not separate categories (what counts as abnormal depends on culture and religion)</b></p><p class="s"><span class="tag">Answered in class</span> 14-4, eBook p. 327</p></div></details><details><summary>5. Which of the following marks the end of the primary stage of syphilis?</summary><div><p><b>The chancre disappears (then the rash of the secondary stage appears)</b></p><p class="s"><span class="tag">Answered in class</span> 18-29, eBook p. 432</p></div></details><details><summary>6. Who would describe attachment to a fetish object as coming from distorted perceptions and misinterpreted feelings?</summary><div><p><b>Cognitive theorists (learning theory would be the behaviorists)</b></p><p class="s"><span class="tag">Answered in class</span> 14-7, eBook p. 329</p></div></details><details><summary>7. Which of the following is a reason the U.S. Constitution separates church and state?</summary><div><p><b>The Framers wanted to throw off the "shackles of the Old World"</b>, meaning England, where church and state were tightly linked and the state protected the church. They weren't trying to create a Christian nation.</p><p class="s"><span class="tag">From the eBook / HW</span> eBook, "Why Are There Sex Laws?"</p></div></details><details><summary>8. Legal censorship of erotic materials is considered by some to violate the ___ Amendment to the U.S. Constitution.</summary><div><p><b>First Amendment</b></p><p class="s"><span class="tag">From the eBook / HW</span> eBook p. 477–478</p></div></details><details><summary>9. Male sex workers who sell their services to men, typically on the streets, are called ___.</summary><div><p><b>Hustlers</b></p><p class="s"><span class="tag">Answered in class</span> 16-19, eBook p. 377</p></div></details><details><summary>10. Which Supreme Court case (2003) struck down sodomy laws?</summary><div><p><b>Lawrence v. Texas</b> (it ruled sodomy laws an unconstitutional invasion of privacy; in 1986, 24 states still had them)</p><p class="s"><span class="tag">Answered in class</span> 20-3, Ch 20 HW, eBook p. 467</p></div></details><details><summary>11. ___ laws seek to prevent the alleged genetic problems of inbreeding.</summary><div><p><b>Incest laws</b></p><p class="s"><span class="tag">Answered in class</span> 20-2, eBook p. 465–466</p></div></details><details><summary>12. Sensate focus exercises are used to ___.</summary><div><p><b>Remove the goal-oriented attitude toward sex (performance pressure) by having partners take turns touching, with sex and orgasm off-limits</b></p><p class="s"><span class="tag">Answered in class</span> 17-24, eBook p. 406</p></div></details><details><summary>13. What was a reason for the rise in gonorrhea between the 1950s and 1970s?</summary><div><p><b>Women started using the pill as their main contraceptive instead of condoms</b></p><p class="s"><span class="tag">From the eBook / HW</span> Ch 18 HW</p></div></details>
+</section>
+<section class="view" id="ch14">
+<h2>Ch 14 · Variations in sexual behavior</h2>
+<h3>Part 1: What counts as "abnormal"? <span class="s">slides 2–6</span></h3>
+<div class="grid">
+<div class="card"><h4>Four ways to define it <span class="s">14-2</span></h4><ul><li><b>Statistical</b>: rare, few people do it</li><li><b>Sociological</b>: breaks society's norms (this is the one that admits abnormal depends on the culture)</li><li><b>Psychological, the 4 Ds</b>: <b>D</b>ysfunctional, <b>D</b>istress, <b>D</b>eviant, <b>D</b>angerous</li></ul></div>
+<div class="card"><h4>Paraphilia vs. paraphilic disorder <span class="s">14-3</span></h4><p>Paraphilia = an unusual interest. It becomes a <b>disorder</b> only with distress, impairment, or harm to self or others.</p><p><b>Compulsive sexual behavior</b>: intense urges that are out of control and interfere with daily life <span class="s">14-6</span>.</p></div>
+</div>
+<div class="fig"><svg viewBox="0 0 640 170" role="img" aria-label="Continuum of preference for a fetish object, from mild preference to substitute for a human partner"><g font-size="13.5" fill="currentColor"><text x="20" y="20" font-weight="700">Strength of preference for the fetish object</text><text x="20" y="48">Mild</text><text x="20" y="64">preference</text><text x="175" y="48">Strong</text><text x="175" y="64">preference</text><text x="340" y="56">Necessity</text><text x="490" y="48">Substitute for</text><text x="490" y="64">human partner</text></g><rect x="20" y="76" width="600" height="20" rx="4" fill="#c2566b"/><g stroke="#fff" stroke-width="2"><line x1="170" y1="76" x2="170" y2="96"/><line x1="330" y1="76" x2="330" y2="96"/><line x1="480" y1="76" x2="480" y2="96"/></g><g stroke="#c92a2a" stroke-width="2.5" fill="none"><path d="M330 100 V128 H600"/><path d="M590 122 L602 128 L590 134"/></g><text x="340" y="150" font-size="13.5" font-weight="700" fill="#c92a2a">Abnormal from "necessity" onward</text></svg></div>
+<div class="bk"><b>Paraphilia</b> = any sexual activity other than "vanilla sex" (intercourse, oral sex, stroking and so on with a consenting adult), so it just means an atypical interest. <b>Four groups</b> of paraphilias: <b>coercion or pain</b> (sadism, masochism); <b>chronophilias</b>, about the partner's age (pedophilia); <b>courtship disorders</b>, a problem with how to approach a partner (voyeurism, exhibitionism, frotteurism); and <b>fetishism</b> (object fetish, transvestic fetishism, urophilia-coprophilia). A happy BDSM practitioner with consenting adults does <b>not</b> have a disorder. <b>Continuum example</b>: liking silk panties is normal. It's abnormal once they become a <b>necessity</b>. Stealing them is <b>fetishistic disorder</b>. At the extreme they <b>replace a human partner</b>. The same continuum fits voyeurism, exhibitionism and BDSM. 4Ds example: a store clerk fired for having sex with shoppers several times a day = <b>dysfunctional</b>. <span class="s">eBook p. 326–327</span></div>
+<div class="an">A dimmer switch, not a light switch. Liking an object is normal. Needing it every time is the abnormal end.</div>
+<p class="s">Diagram redrawn from slide 14-5 (Figure 1).</p>
+<h3>Part 2: The variations <span class="s">slides 7–23</span></h3>
+<table class="stack"><thead><tr><th>Term</th><th>Meaning</th><th>Key detail</th></tr></thead><tbody>
+<tr><td><b>Fetishism</b> <span class="s">7</span></td><td>Sexual fixation on an object (not a person)</td><td>Starts early in life. Learning theory: a learned association. Cognitive view: distorted thinking</td></tr>
+<tr><td><b>Transvestism</b> <span class="s">9</span></td><td>Cross-dressing <i>for sexual arousal</i></td><td>Occasional cross-dressing is harmless and victimless. More common in men (HW)</td></tr>
+<tr><td>Drag queen / female impersonator <span class="s">8</span></td><td>A man in women's clothing; an impersonator does it as an entertainment job</td><td>Not about arousal</td></tr>
+<tr><td><b>Sexual sadism</b> <span class="s">10</span></td><td>Arousal from another person's suffering</td><td>Paired with masochism as "S-M"</td></tr>
+<tr><td><b>Sexual masochism</b> <span class="s">10</span></td><td>Arousal from being beaten, bound or humiliated</td><td>One theory: escaping self-awareness (the pressures of the male role) <span class="s">13</span></td></tr>
+<tr><td>B-D / D-S <span class="s">11</span></td><td>Bondage &amp; discipline (restraint) / dominance &amp; submission (power consensually given)</td><td>Sociologists: the key is D-S, not pain <span class="s">14</span></td></tr>
+<tr><td><b>Voyeurism</b> <span class="s">15</span></td><td>Arousal from watching <i>unsuspecting</i> people nude or having sex</td><td>"Peeping toms"</td></tr>
+<tr><td><b>Exhibitionism</b> <span class="s">15–16</span></td><td>Usually a man exposing his genitals to a <i>nonconsenting</i> person</td><td>Wants shock, so the best response is to stay calm</td></tr>
+<tr><td><b>Hypersexuality</b> <span class="s">17</span></td><td>An excessive, insatiable sex drive</td><td>Nymphomania (women), satyriasis (men). One definition: 7+ orgasms a week for 6+ months</td></tr>
+<tr><td>Asexuality <span class="s">18</span></td><td>Lack of sexual attraction</td><td>More likely in women. <i>Not</i> a mental disorder. Asexual people still masturbate</td></tr>
+<tr><td>Asphyxiophilia <span class="s">21</span></td><td>Cutting off one's own oxygen to boost arousal</td><td>Most deaths are men</td></tr>
+<tr><td>Zoophilia <span class="s">21</span></td><td>Sexual contact with an animal</td><td>Also called bestiality or sodomy</td></tr>
+<tr><td><b>Frotteurism</b> <span class="s">22</span></td><td>Rubbing genitals against a <i>nonconsenting</i> person</td><td></td></tr>
+<tr><td>Troilism <span class="s">22</span></td><td>Threesomes</td><td>May reflect negotiated nonmonogamy</td></tr>
+<tr><td>Saliromania <span class="s">22</span></td><td>Desire to damage or soil a woman, her clothes or her image</td><td>Mainly men</td></tr>
+<tr><td>Coprophilia / urophilia <span class="s">23</span></td><td>Feces / urine important to satisfaction</td><td></td></tr>
+<tr><td>Necrophilia <span class="s">23</span></td><td>Sexual contact with a dead person</td><td></td></tr>
+<tr><td>Sexsomnia <span class="s">23</span></td><td>Sex acts during sleep</td><td>Counted as a sleep disorder, not a paraphilia</td></tr>
+</tbody></table>
+<div class="bk"><b>Why fetishes develop: two theories.</b> <b>Learning theory</b>: <b>classical conditioning</b> builds a learned link between the object and arousal/orgasm, sometimes after a single experience. One example is Krafft-Ebing's 1886 case of a shoe fetishist in <i>Psychopathia Sexualis</i>. In a 1966 lab study (Rachman), men were conditioned to be aroused by pictures of shoes. <b>Cognitive theory</b>: a cognitive distortion makes the person see the object as erotic. Guilt about the urge creates arousal that gets <b>misread as sexual arousal</b>, the ritual brings orgasm and brief relief, and then more guilt starts the chain again. Fetishes start <b>early</b>: the average age of first arousal by feet or shoes was <b>12</b>. In one online sample of fetishists, 22% were drawn to a body part, 11% to an object, 3% to a material, 2% to clothing. In a sample of kink-community women, 75% had been aroused by an object (lingerie, shoes, leather, rubber). <span class="s">eBook p. 328–329</span></div>
+<div class="an">Watch the words "nonconsenting" and "unsuspecting". Voyeurism, exhibitionism and frotteurism all need an unwilling person, and that's what makes them a problem <span class="s">14-16</span>.</div>
+<div class="card"><h4>S-M facts that show up on tests <span class="s">14-12, 14</span></h4><ul><li>Rare: 2.2% of men and 1.3% of women</li><li>Fantasies are much more common than actually doing it</li><li>It runs on <b>scripts</b> and "scenes" (play). Four theme clusters: hypermasculinity, administering/receiving, physical restriction, humiliation</li><li>Most people prefer the <b>passive ("bottom")</b> role</li></ul></div>
+<div class="card"><h4>Cybersex <span class="s">14-19, 20</span></h4><p>Online sexual activity comes in three kinds: <b>non-arousal</b> (looking up info, dating sites), <b>solitary-arousal</b> (viewing images, watching a webcam), <b>partnered-arousal</b> (VR sex). The internet leads to compulsive use because of the <b>3 A's: anonymity, accessibility, affordability</b>.</p></div>
+<h3>Who reports it more: males, females or both?</h3>
+<p>The class discussion on paraphilias asked this for each one, so it's worth knowing. All of this comes from the slides:</p>
+<table class="stack"><thead><tr><th>Variation</th><th>More common in</th><th>Detail</th></tr></thead><tbody>
+<tr><td>Transvestism / cross-dressing</td><td><b>Men</b></td><td>Almost always men cross-dressing for arousal <span class="s">14-9</span></td></tr>
+<tr><td>Exhibitionism</td><td><b>Men</b></td><td>"Usually a man" exposing himself <span class="s">14-15</span></td></tr>
+<tr><td>Sadism / masochism (S-M)</td><td><b>Men</b> slightly</td><td>2.2% of men vs. 1.3% of women. Masochism theory: escaping the pressures of the male role <span class="s">14-12, 13</span></td></tr>
+<tr><td>Asphyxiophilia</td><td><b>Men</b></td><td>Most deaths are men <span class="s">14-21</span></td></tr>
+<tr><td>Saliromania</td><td><b>Men</b></td><td>Found mainly in men <span class="s">14-22</span></td></tr>
+<tr><td>Hypersexuality</td><td><b>Both</b></td><td>Nymphomania (women), satyriasis (men) <span class="s">14-17</span></td></tr>
+<tr><td>Asexuality (not a paraphilia)</td><td><b>Women</b></td><td>More likely in women <span class="s">14-18</span></td></tr>
+</tbody></table>
+<div class="bk"><b>Why mostly men?</b> <b>Most sexual variations are practiced mainly by men.</b> Transvestism is rare in women: in a Swedish national survey, about <b>3% of men vs. 0.4% of women</b> had ever cross-dressed with sexual arousal. Two reasons: culture <b>tolerates women in masculine clothes but not men in feminine clothes</b>, and women's clothing is designed to be erotic while men's is functional. The bigger point is that a variation is often defined for one gender, while the same act by the other gender isn't seen as deviant. <span class="s">eBook p. 330</span></div>
+<div class="bk"><b>Transvestite facts</b>: in one sample, 87% were heterosexual, 60% were married, and 66% first cross-dressed before age 10. Wives often go through <b>4 stages</b>: discovery or disclosure, turmoil, negotiation, then a new balance. Occasional private cross-dressing is <b>harmless and victimless</b>. It's a problem only if it becomes the person's only source of arousal or a compulsion that causes distress or impairment. <span class="s">eBook p. 330</span></div>
+<div class="hw">The class discussion also stressed three things: the difference between an atypical <b>interest</b> and a paraphilic <b>disorder</b> (distress, impairment or risk of harm), how the <b>internet</b> shapes atypical interests (the 3 A's, online communities), and that <b>culture</b> decides what counts as "typical" (the sociological approach).</div>
+<h3>Part 3: Prevention and treatment <span class="s">slides 24–29</span></h3>
+<div class="grid">
+<div class="card"><h4>Prevention <span class="s">24–25</span></h4><p><b>Primary</b> prevention stops problems before they start, and it's hard because the categories are fuzzy. <b>Secondary</b> (HW) = diagnose and treat as early as possible. <b>Childhood sexual abuse</b> is a clear risk factor.</p></div>
+<div class="card"><h4>Treatment <span class="s">26–29</span></h4><ul><li>Surgical castration: not recommended</li><li><b>Hormonal</b>: drugs that reduce sexual desire</li><li><b>Psychopharmacological</b> (e.g. SSRIs): treat the depression or OCD and the paraphilia improves</li><li><b>CBT</b>: the only approach consistently shown to work. Biggest effect with rapists, then exhibitionists, smallest with intrafamily child offenders</li><li><b>MST</b>: for young offenders (family therapy, skills, CBT)</li></ul></div>
+</div>
+
+<h3>Try it</h3>
+<details><summary>Ranjit has his partner put a pillow over his face as he nears orgasm. What is this?</summary><div>Asphyxiophilia <span class="s">14-21</span></div></details>
+<details><summary>Which approach to "abnormal" admits that it depends on the culture?</summary><div>Sociological <span class="s">14-2</span></div></details>
+<details><summary>A man rubs against strangers on a crowded train. Name it.</summary><div>Frotteurism, because the person is nonconsenting <span class="s">14-22</span></div></details>
+<details><summary>What turns a paraphilia into a paraphilic disorder?</summary><div>Distress, impairment in daily life, or harm to self or others <span class="s">14-3</span></div></details>
+<details><summary>Which treatment is the only one consistently shown to work?</summary><div>CBT-based programs <span class="s">14-29</span></div></details>
+<details><summary>Which is NOT a form of cross-dressing: drag, transvestism, female impersonation, voyeurism?</summary><div>Voyeurism</div></details>
+</section>
+
+<section class="view" id="ch15">
+<h2>Ch 15 · Sexual coercion</h2>
+<h3>Part 1: Rape and its impact <span class="s">slides 2–10</span></h3>
+<div class="grid">
+<div class="card"><h4>Numbers <span class="s">15-2, 17</span></h4><ul><li>Only about <b>23%</b> of rapes are reported (one of the most underreported crimes)</li><li>About 1 in 5 women will be raped in their lifetime</li><li>Lifetime rates: 18% of women, 1.4% of men</li><li>College: <b>78%</b> are by someone the victim knows, 24% by a dating partner <span class="s">15-7</span></li></ul></div>
+<div class="card"><h4>Impact <span class="s">15-3 to 6</span></h4><p><b>PTSD</b>: anxiety, depression, nightmares, not feeling safe. Many recover a lot within a year. Recovery is worse with prior violence, more severe violence, or <b>negative reactions when she tells someone</b>. <b>Post-traumatic growth</b> means positive change after trauma.</p></div>
+<div class="card"><h4>Date rape <span class="s">15-7, 8</span></h4><p>Men misread warmth as sexual interest. Aggressive men have a <b>"suspicious schema"</b>: they believe women don't communicate honestly. Rohypnol ("roofie") is the date-rape drug.</p></div>
+<div class="card"><h4>Marital rape <span class="s">15-9, 10</span></h4><p>13% of married women. Over half of female victims are raped by an intimate partner. Linked to <b>battering</b>. Motives: anger, power, sadism, wanting sex regardless.</p></div>
+</div>
+<h3>Part 2: Why rape happens <span class="s">slides 11–16</span></h3>
+<div class="fig"><svg viewBox="0 0 640 230" role="img" aria-label="Four theories of rape"><g font-size="14" fill="currentColor"><rect x="10" y="10" width="300" height="95" rx="12" fill="none" stroke="#c92a2a" stroke-width="2"/><text x="24" y="36" font-weight="700">Victim-precipitated</text><text x="24" y="60">"She asked for it"</text><text x="24" y="82">Blames the victim</text><rect x="330" y="10" width="300" height="95" rx="12" fill="none" stroke="#5f3dc4" stroke-width="2"/><text x="344" y="36" font-weight="700">Psychopathology</text><text x="344" y="60">A psychologically disturbed man</text><text x="344" y="82">Blames one sick person</text><rect x="10" y="120" width="300" height="100" rx="12" fill="none" stroke="#0b7285" stroke-width="2"/><text x="24" y="146" font-weight="700">Feminist</text><text x="24" y="170">Gender-role socialization,</text><text x="24" y="190">sex + power, eroticized violence</text><text x="24" y="210">Inequality = cause AND result</text><rect x="330" y="120" width="300" height="100" rx="12" fill="none" stroke="#e67700" stroke-width="2"/><text x="344" y="146" font-weight="700">Social disorganization</text><text x="344" y="170">Rape rises when a community's</text><text x="344" y="190">social organization breaks down</text></g></svg></div>
+<div class="bk"><b>The book's version.</b> <b>Victim-precipitated</b>: rape is "always" the woman's fault, which is victim-blaming. <b>Psychopathology</b>: the rapist's own deviance causes the crime. <b>Feminist</b>: in some rapes men use sex to show power over women, and in others they use power to get sex. The book's 4th theory is <b>Sociological</b> (the slide's "social disorganization"). It rests on two ideas. <b>Sexual citizenship</b>: knowing your own right to sexual self-determination and respecting the same right in others, which can help a victim resist. <b>Sexual geographies</b>: who controls the space. On many campuses, fraternity men control the party spaces, and sororities aren't allowed to hold similar parties. <b>Research</b>: across 38 countries, the more hostility men in a culture show toward women, the more sexual coercion women there report. Believing <b>rape myths</b> is linked to committing sexual coercion. <span class="s">eBook p. 344</span></div>
+<div class="cl">The four theories on the exam are the ones in the diagram (with <b>social disorganization</b> as #4). Sexual citizenship is not on the exam.</div>
+<div class="an">Ask "who gets the blame?" The victim means victim-precipitated. One sick man means psychopathology. The whole culture's gender roles means feminist. A falling-apart neighborhood means social disorganization.</div>
+<div class="card"><h4>What research says contributes to rape <span class="s">15-12</span></h4><p>Cultural values · sexual scripts · early family influences · peer-group influences · characteristics of the situation · miscommunication · sex and power motives · masculinity norms and men's attitudes.</p></div>
+<div class="card" id="sorter"><h4>Quick sorter: which theory?</h4><p id="srtQ" style="font-weight:700"></p><div class="bar" id="srtB"></div><p id="srtF" class="why"></p></div>
+<div class="grid">
+<div class="card"><h4>Rape culture and myths <span class="s">15-13</span></h4><p>Myths: the victim caused it, the victim made it up, the victim wanted it, men can't control themselves.</p></div>
+<div class="card"><h4>Alcohol <span class="s">15-14</span></h4><p>Drunk men are more likely to assault, and hostile men feel more <i>justified</i>. For victims, alcohol weakens decision-making and lowers the anxiety that would otherwise protect them.</p></div>
+<div class="card"><h4>Rapists <span class="s">15-15, 16</span></h4><p>Views that support rape, entitlement, poor self-control, <b>low empathy</b>, peers who approve of forced sex. They explain it by blaming the victim, hostile sexism, or "uncontrollable urges".</p></div>
+</div>
+
+<h3>Part 3: Special groups and prevention <span class="s">slides 17–22</span></h3>
+<ul><li><b>Prison</b>: coercion reported by 22% of men and 7% of women. Staff were the perpetrators in 18% of cases. Rape is used to build a dominance hierarchy. Inmates' suggestion: <b>segregate the most vulnerable</b> <span class="s">18</span></li><li><b>Ethnicity</b>: African American women may feel they won't be believed. For some Asian men, fear of losing face is a deterrent <span class="s">19</span></li><li>Prevention in 3 steps: avoid high-risk situations, then self-defense, then change attitudes <span class="s">20</span>. Program types: awareness, empathy, social-norms, skills, <b>bystander intervention</b> (not "drug-based") <span class="s">22</span></li></ul>
+<h3>Part 4: Child sexual abuse <span class="s">slides 23–30</span></h3>
+<div class="grid">
+<div class="card"><h4>Patterns <span class="s">23, 24</span></h4><p>22% of women and 8% of men (data from 22 countries). Mostly male perpetrators, mostly touching. Strangers are rare (7% / 4%). <b>Family friends and relatives</b> are most common.</p></div>
+<div class="card"><h4>Online <span class="s">25</span></h4><p><b>Sexual solicitation</b>: a predator gains a minor's trust online and sets up a meeting (18% of girls, 8% of boys). <b>Sextortion</b>: threatening to share images to get more. About half of victims knew the person.</p></div>
+<div class="card"><h4>Incest <span class="s">26</span></h4><p><b>Incest</b> = sexual contact between <b>blood relatives</b>, often extended to non-blood relatives like <b>stepfather and stepdaughter</b> (so stepsiblings count). <b>Sibling incest</b> is probably the most common form. Every state has a law against it <span class="s">20-2</span>.</p></div>
+<div class="card"><h4>Worst outcomes <span class="s">27, 28</span></h4><p>Most severe when it involved intercourse, went on for years, or was by a father or stepfather. Testifying can be as traumatic as the abuse. CBT works.</p></div>
+<div class="card"><h4>Pedophilia <span class="s">29, 30</span></h4><p>Adult attraction to prepubescent children (about 13 or under). Repeat offenders with stable preferences. Most experts think it can't be changed. Treatments: castration, antiandrogens, SSRIs, behavior therapy, CBT.</p></div>
+</div>
+<h3>Part 5: Harassment <span class="s">slides 31–36</span></h3>
+<div class="card"><h4>EEOC definition <span class="s">31</span></h4><p>Unwelcome advances, requests for favors, or sexual conduct when (1) going along with it is a condition of the job, (2) the response is used for job or school decisions, or (3) it creates a hostile environment.</p></div>
+<table class="stack"><thead><tr><th>Harassment type <span class="s">15-33</span></th><th>Motive</th></tr></thead><tbody><tr><td>Earnest</td><td>Wants sexual intimacy</td></tr><tr><td>Hostile</td><td>Dominates a woman he sees as competition</td></tr><tr><td>Paternalistic–ambivalent</td><td>Wants to be like a father</td></tr><tr><td>Competitive–ambivalent</td><td>Attraction mixed with wanting to dominate</td></tr></tbody></table>
+<p>Education: <i>Alexander v. Yale</i> (Title IX). It's worse when the harasser is a teacher. Institutional causes include tolerance, male-dominated settings, hierarchy, and Title IX compliance that's only symbolic <span class="s">34–35</span>. Doctor–patient and therapist–client sex is damaging because of the unequal power <span class="s">36</span>.</p>
+<div class="hw">"If you sleep with me, your promotion is guaranteed" = <b>quid pro quo</b> harassment. The slides describe it (condition of employment) but never use that name.</div>
+<h3>Try it</h3>
+<details><summary>Which theory says rape comes from the eroticization of violence?</summary><div>Feminist <span class="s">15-11</span></div></details>
+<details><summary>Which is a rapist LEAST likely to have: empathy, friends who condone forced sex, poor inhibition, aggressive impulses?</summary><div>Empathy <span class="s">15-15</span></div></details>
+<details><summary>Nadia says that since her rape she feels more grateful to be alive and wants to help others. Name it.</summary><div>Post-traumatic growth <span class="s">15-6</span></div></details>
+<details><summary>True or false: sexually aggressive men are LESS likely to have a "suspicious schema".</summary><div>False. They are MORE likely to have one <span class="s">15-8</span></div></details>
+<details><summary>Which child-abuse outcome factors make effects most severe?</summary><div>Intercourse, repeated over years, committed by a father or stepfather <span class="s">15-28</span></div></details>
+</section>
+
+<section class="view" id="ch16">
+<h2>Ch 16 · Sex for sale</h2>
+<h3>Part 1: Sex work venues <span class="s">slides 2–8</span></h3>
+<h4 style="margin:.4em 0;font-size:18px">Female sex workers: status ladder</h4>
+<div class="fig"><svg viewBox="0 0 640 260" role="img" aria-label="Status ladder of sex work venues"><g font-size="14" fill="currentColor"><line x1="40" y1="20" x2="40" y2="240" stroke="#0b7285" stroke-width="3"/><text x="10" y="16" font-size="12">more $ / control</text><text x="10" y="256" font-size="12">more risk / arrests</text><g font-weight="700"><text x="60" y="44">Call girl</text><text x="60" y="94">In-call service / brothel</text><text x="60" y="144">Massage parlor</text><text x="60" y="194">Out-call / escort</text><text x="60" y="238">Streetwalker</text></g><text x="300" y="44">own residence, middle class, upscale</text><text x="300" y="94">shifts, hourly; madam takes a cut</text><text x="300" y="144">some legit massage</text><text x="300" y="194">goes to client: can't control setting</text><text x="300" y="238">most visible, pimps, disease, violence</text></g></svg></div>
+<div class="an">Think of it like a job ladder. The higher the rung, the more money and control the worker has. The lower the rung, the more danger and the more arrests.</div>
+<ul><li><b>Brothel</b>: fell off after WWII. <b>In-call services</b> are the modern equivalent <span class="s">4</span></li><li><b>Strip clubs</b> run from "gentlemen's clubs" to dive bars. Like massage parlors, they range from high-end to low-end (HW) <span class="s">7</span></li><li><b>Camgirls</b> sell erotic webcam shows <span class="s">8</span></li><li>Legal in <b>Nevada</b> only (some counties) <span class="s">20-6</span></li></ul>
+<div class="grid">
+<div class="card"><h4>Third parties <span class="s">9</span></h4><p><b>Pimp</b>: companion, protector and master who provides food, shelter or drugs and lives off her earnings. <b>Madam</b>: a woman who manages a brothel, in-call, out-call or escort service. Both reduce the worker's autonomy.</p></div>
+<div class="card"><h4>Sex trafficking <span class="s">10</span></h4><p>Recruiting and controlling people for sexual exploitation by force, threat or deception. Victims are often treated as criminals. A "child sex slave" is aged 10–17.</p></div>
+<div class="card" style="border-left:5px solid var(--teal)"><h4>Male sex workers <span class="s">19</span></h4><p><b>Gigolo</b>: ongoing companionship and sex for a woman, for money. <b>Hustler</b>: sells to men. Also escorts or "call boys". Men serving women almost never work the street.</p></div>
+</div>
+<h3>Part 2: Careers, well-being, customers <span class="s">slides 11–20</span></h3>
+<ul><li>Entry: bad childhood experiences and exploitative men, <i>or</i> economic need and few job skills, plus force <span class="s">11–12</span></li><li>Apprenticeship: techniques, negotiating, values. "Squaring up" = leaving the life <span class="s">12</span></li><li>Well-being: ¼ doing well, ¼ many ailments, ½ in the middle. Streets are riskiest. HIV risk is in all venues <span class="s">13–14</span>. In the West, HIV risk is <b>higher in their private sex life than in sex work</b> (HW)</li><li>Coping: drugs and alcohol, shutting down feelings, seeing it as professional, separating it from private life <span class="s">15</span></li><li>"Johns": about 50% occasional, nearly 50% repeat, the rest compulsive. They score higher on likelihood to rape and on hostile masculinity. The appeal is the clear, bounded interaction <span class="s">17–18</span></li><li><b>Sex tourism</b>: driven by migration, commodified intimacy, and globalization <span class="s">20</span></li></ul>
+<h3>Part 3: Pornography <span class="s">slides 21–37</span></h3>
+<table class="stack"><thead><tr><th>Term</th><th>Meaning</th></tr></thead><tbody><tr><td>Pornography</td><td>Sexually arousing art, literature or films</td></tr><tr><td><b>Obscenity</b></td><td>The <i>legal</i> term: offensive to decency, or meant to arouse lust</td></tr><tr><td>Erotica</td><td>Arousing material that is <b>not degrading</b> (soft-core)</td></tr><tr><td>Kiddie porn</td><td>Sexually explicit images of anyone under 18 (producing, selling or possessing is a crime)</td></tr></tbody></table>
+<div class="grid">
+<div class="card"><h4>Effects theories <span class="s">33–36</span></h4><p><b>Sexual script theory</b>: media teaches scripts. <b>Differential susceptibility to media effects model</b>: explains why porn hurts <i>some</i> viewers and not others. Risky men are those with antisocial traits and hostile masculinity who use porn often.</p></div>
+<div class="card"><h4>Long-term correlates <span class="s">35</span></h4><p>More permissive attitudes, attitudes supporting violence against women, risky sex, aggression, and <b>lower</b> relationship and sexual satisfaction.</p></div>
+<div class="card"><h4>Ads <span class="s">28</span></h4><p>"Sex sells"? Sexual ads do <b>not</b> improve brand memory or buying intentions, because attention sticks to the arousing cues.</p></div>
+<div class="card"><h4>Feminist objections <span class="s">37</span></h4><p>Debases and objectifies women, links sex with violence, glamorizes unequal power. (Unequal pay for performers is <b>not</b> on the list.)</p></div>
+</div>
+<div class="bk"><b>Child pornography</b> = any sexually explicit image of a person <b>under 18</b>. Every state bans producing, distributing or possessing it. The age of consent for sex is often 16 or 17 under state law, but federal child-porn law still counts anyone under 18 as a minor, so the two rules are separate. Use <b>under 18</b> on the exam (slide 16-22 says "under 12", but slide 16-27 and the eBook both say under 18). <span class="s">eBook p. 381</span></div>
+<div class="fl">Slide 16-30 says "More than 1 million students may be employed in the U.S." with no context (employed as what?). Worth asking.</div>
+<h3>Try it</h3>
+<details><summary>Out-call service that sends a well-dressed worker from an agency for a high rate?</summary><div>Escort service <span class="s">16-5</span></div></details>
+<details><summary>Legal term for material that is foul, disgusting or lewd?</summary><div>Obscenity <span class="s">16-21</span></div></details>
+<details><summary>Which model explains why porn affects some people and not others?</summary><div>Differential susceptibility to media effects model <span class="s">16-33</span></div></details>
+<details><summary>Male sex worker who sells to men?</summary><div>Hustler <span class="s">16-19</span></div></details>
+<details><summary>What % of johns are occasional?</summary><div>About 50% <span class="s">16-17</span></div></details>
+</section>
+
+<section class="view" id="ch17">
+<h2>Ch 17 · Sexual disorders and sex therapy</h2>
+<h3>Part 1: The disorders <span class="s">slides 2–10</span></h3>
+<p><b>Sexual disorder</b> = a problem with sexual response that causes distress. <b>Lifelong</b> = there since sex began. <b>Acquired</b> = appeared after normal functioning <span class="s">2</span>.</p>
+<table class="stack"><thead><tr><th>Phase</th><th>Women</th><th>Men</th><th>How common</th></tr></thead><tbody>
+<tr><td><b>Desire</b></td><td>Female sexual interest/arousal disorder (DSM-5 merged the two)</td><td>Male hypoactive sexual desire disorder</td><td>Low desire is the most common complaint for women (HW). About 7% of premenopausal women (HW)</td></tr>
+<tr><td><b>Arousal</b></td><td>FSAD: no response, no lubrication</td><td><b>Erectile disorder</b></td><td>ED: under 10% before 40, about 30% in their 60s. Most common in men seeking therapy (HW)</td></tr>
+<tr><td><b>Orgasm</b></td><td>Female orgasmic disorder (anorgasmia). <b>Situational</b> = orgasm in some settings but not others</td><td><b>Premature ejaculation</b> (about 15%); delayed ejaculation (rare)</td><td>Anorgasmia: about 20% of women</td></tr>
+<tr><td><b>Pain</b></td><td><b>Vaginismus</b>: spasm of the outer third of the vagina. Dyspareunia. DSM-5 calls both <b>genito-pelvic pain/penetration disorder</b></td><td>Dyspareunia (rare)</td><td></td></tr>
+</tbody></table>
+<p><b>Discrepancy of sexual desire</b>: partners want very different amounts. Not a disorder in one person <span class="s">3</span>.</p>
+
+<h3>Part 2: Causes <span class="s">slides 11–23</span></h3>
+<div class="grid">
+<div class="card"><h4>Organic (physical) <span class="s">11–13</span></h4><p>ED: heart and circulation problems, diabetes, hypogonadism, spinal injury. Pain: problems of the vaginal entrance, vagina or pelvis. In men, poor hygiene, allergy to latex or spermicide, prostate problems. PE and female orgasm problems are <b>mostly psychological</b>.</p></div>
+<div class="card"><h4>Drugs <span class="s">14–16</span></h4><p>Alcohol (short-term effects, expectancy, chronic abuse, e.g. <b>testicular atrophy</b> in HW). Cocaine causes desire and erection problems. Meth means risky sex. Opiates strongly suppress desire. Antihistamines <b>reduce</b> lubrication. <b>Blood-pressure drugs</b> can cause ED.</p></div>
+<div class="card"><h4>Immediate psychological causes <span class="s">17</span></h4><p>Fear of failure, <b>cognitive interference</b>, <b>spectatoring</b> (Masters &amp; Johnson: watching and judging yourself), poor communication, ineffective stimulation.</p></div>
+<div class="card"><h4>Prior learning <span class="s">18</span></h4><p>Sexual abuse, strict religion, being punished for sexual curiosity, the double standard. (Prior learning is NOT an organic factor.)</p></div>
+<div class="card"><h4>Other <span class="s">19–21</span></h4><p>Emotions, lifestyle (smoking, drinking, obesity), the <b>excitation–inhibition model</b> (low excitation and/or high inhibition), the <b>cognitive–physiological model</b>, and relationship problems (anger, sex used as a weapon, power struggles, fear of intimacy).</p></div>
+<div class="card"><h4>"New View" of women's problems <span class="s">22–23</span></h4><p>The old categories treat men and women as equal and ignore relationships and variation. The four new categories: sociocultural/political/economic, partner and relationship, psychological, medical.</p></div>
+</div>
+<div class="bk"><b>Five groups of causes</b>: physical factors, drugs, individual psychological factors, combined cognitive + physiological factors, and interpersonal factors. <b>ED physical causes</b>: heart and circulation problems (erection depends on blood flowing in through arteries and veins tightening so it can't flow out), <b>diabetes</b> (35–90% of diabetic men have ED, and ED can be the <b>first sign</b> of diabetes), <b>hypogonadism</b> (low testosterone), hyperprolactinemia, damage to the <b>lower spinal cord</b> (the erection reflex center), severe stress or fatigue, and some prostate surgery. Splitting causes into "organic vs. psychological" is an <b>oversimplification</b>: a physical problem often leads to anxiety that makes it worse, so many people need <b>both medical treatment and psychotherapy</b>. <b>Premature ejaculation</b> is mostly psychological. The <b>acquired</b> kind can be physical (prostatitis, multiple sclerosis). Sociobiologists' "survival of the fastest" idea: ejaculating fast helped our ancestors' odds. <span class="s">eBook p. 398–399</span></div>
+<div class="bk"><b>More causes.</b> <b>Delayed ejaculation</b>: can come from MS, spinal cord injury or prostate surgery, but is most often psychological. <b>Female orgasmic disorder</b>: severe illness, poor health, extreme fatigue or spinal cord injury, but <b>most cases are psychological</b>. <b>Dyspareunia in women</b> is often organic, in three groups: (1) the <b>vaginal entrance</b> (hymen remnants, scars, Bartholin gland infection), (2) the <b>vagina</b> (infections, allergy to spermicide or latex, thinning walls with age), (3) <b>pelvic</b> problems (PID, endometriosis, tumors, cysts). In men: poor hygiene under the foreskin, latex or spermicide allergy, prostate problems. <span class="s">eBook p. 399–400</span></div>
+<div class="an">Spectatoring is like being both the player and the referee at once. You're so busy judging your performance that you can't actually play.</div>
+<h3>Part 3: Therapies <span class="s">slides 24–36</span></h3>
+<div class="bk"><b>Six kinds of therapy</b>: behavior therapy, CBT, mindfulness, acceptance and commitment therapy, couple therapy, and biomedical therapies. <b>Behavior therapy</b> assumes sex problems are <b>learned</b> (prior learning, kept going by rewards and punishments), so they can be <b>unlearned</b> through new conditioning. Key technique: <b>systematic desensitization</b>, gradual exercises that reduce anxiety. <b>Masters and Johnson (1970)</b> saw disorders as learned behaviors rather than psychiatric illness. They used a fast <b>2-week program</b> of education and behavioral "homework", with the goal of ending <b>goal-oriented</b> sexual performance. <span class="s">eBook p. 406</span></div>
+<table class="stack"><thead><tr><th>Therapy</th><th>What it does</th></tr></thead><tbody>
+<tr><td>Behavior therapy</td><td>Learning theory: <b>systematic desensitization</b> (step-by-step exposure to reduce anxiety), <b>sensate focus</b> (removes the goal-oriented attitude), education</td></tr>
+<tr><td>CBT</td><td>Behavior therapy + <b>restructuring negative thought patterns</b></td></tr>
+<tr><td>Mindfulness</td><td>Calm, nonjudgmental attention to the present. Used in online sex therapy</td></tr>
+<tr><td>Couple therapy</td><td>Treats the relationship. 5-part ED model: anxiety reduction, education, script work, conflict resolution, relapse prevention</td></tr>
+<tr><td><b>Stop-start</b></td><td>For premature ejaculation: stimulate, stop, repeat until he learns control</td></tr>
+<tr><td><b>Directed masturbation</b></td><td>Most effective treatment for primary (lifelong) female orgasmic disorder</td></tr>
+<tr><td>Kegels / bibliotherapy</td><td>Pelvic muscle exercise for orgasm problems / self-help books</td></tr>
+<tr><td>Drugs</td><td>Viagra, Cialis, Levitra, Zydena for ED. Testosterone for hypogonadism. Flibanserin (Addyi) = "female Viagra", not effective</td></tr>
+<tr><td>Devices / surgery</td><td>Intracavernosal injection, suction device, <b>penile prosthesis</b> (last resort, destroys natural erection)</td></tr>
+</tbody></table>
+<div class="card"><h4>How well it works <span class="s">35–36</span></h4><ul><li>Primary orgasmic disorder: very well (directed masturbation). <b>Acquired</b> orgasmic disorder: less successful</li><li>Vaginismus: dilators. PE: drugs + CBT. HSD in women: Masters &amp; Johnson and CBT (HW adds <b>CBT and mindfulness</b>)</li><li>Critique: <b>medicalization</b>, a quick pill while anxiety and relationship problems are ignored</li></ul></div>
+<p><b>Avoiding disorders</b> <span class="s">37</span>: communicate, don't spectate, no performance goals, be choosy about when and where (don't rush), expect "failures". <b>Choosing a therapist</b> <span class="s">38</span>: most states don't license sex therapists. AASECT certifies them.</p>
+<h3>Try it</h3>
+<details><summary>Carlie can orgasm while masturbating but not during intercourse.</summary><div>Situational orgasmic disorder <span class="s">17-8</span></div></details>
+<details><summary>Roberto lost his erection last time and now skips the date out of fear. Which immediate cause?</summary><div>Anxieties (fear of failure) <span class="s">17-17</span></div></details>
+<details><summary>Treatment for premature ejaculation?</summary><div>Stop-start technique <span class="s">17-28</span></div></details>
+<details><summary>Which disorder is somewhat less successfully treated?</summary><div>Acquired orgasmic disorder <span class="s">17-35</span></div></details>
+<details><summary>Which drugs can REDUCE vaginal lubrication?</summary><div>Antihistamines <span class="s">17-16</span></div></details>
+</section>
+
+<section class="view" id="ch18">
+<h2>Ch 18 · Sexually transmitted infections</h2>
+<h3>Part 1: The STI table <span class="s">slides 2–33</span></h3>
+<div class="bar" id="stiF"></div>
+<div style="overflow-x:auto"><table class="stack" id="stiT"><thead><tr><th>STI</th><th>Type</th><th>Cause</th><th>Symptoms</th><th>Treatment / cure</th><th>Vaccine?</th></tr></thead><tbody></tbody></table></div>
+<div class="out">Treatments for <b>syphilis</b> and <b>trich</b> aren't on the slides. The standard drugs are penicillin for syphilis and metronidazole for trich. For <b>gonorrhea</b>, the slide only says penicillin and tetracycline no longer work well. The current drug, ceftriaxone, isn't on the slides.</div>
+<div class="card"><h4>Drill: bacteria, virus or parasite?</h4><p id="drQ" style="font-weight:700;font-size:20px"></p><div class="bar" id="drB"></div><p id="drF" class="why"></p></div>
+<div class="an">Bacteria are like weeds: antibiotics pull them out, so they're <b>curable</b>. Viruses move into your cells like a squatter, so you can <b>manage</b> them but usually not evict them.</div>
+<h3>Part 2: Stage timelines</h3>
+<div class="fig"><svg viewBox="0 0 640 150" role="img" aria-label="Syphilis stages"><g font-size="13.5" fill="currentColor"><text x="10" y="18" font-weight="700">Syphilis <tspan font-weight="400" font-size="12">(18-29)</tspan></text><rect x="10" y="30" width="140" height="36" rx="8" fill="#e8590c"/><rect x="160" y="30" width="150" height="36" rx="8" fill="#f59f00"/><rect x="320" y="30" width="150" height="36" rx="8" fill="#868e96"/><rect x="480" y="30" width="150" height="36" rx="8" fill="#c92a2a"/><g fill="#fff" font-weight="700"><text x="22" y="53">Primary</text><text x="172" y="53">Secondary</text><text x="332" y="53">Latent</text><text x="492" y="53">Late</text></g><text x="10" y="88">painless chancre</text><text x="160" y="88">chancre gone, body rash</text><text x="320" y="88">no symptoms, still</text><text x="320" y="106">infected, years</text><text x="480" y="88">organ damage</text><text x="10" y="138" fill="#868e96">Congenital = passed from mother to baby</text></g></svg></div>
+<div class="bk">The <b>latent</b> stage can last for years. There are <b>no symptoms</b>, but the bacterium is <b>burrowing into body tissues</b> (blood vessels, brain and spinal cord, bones). After about the <b>first year</b> of latency it is <b>no longer infectious</b>, except that a pregnant woman can still pass it to her fetus. About half stay latent for life, and the other half move on to <b>late syphilis</b> (heart and blood vessels, or the brain and spinal cord). So if a question lists all three facts, the answer is <b>"All answer choices are correct"</b>. <span class="s">eBook p. 433</span></div>
+<div class="bk">Gonorrhea is the <b>oldest</b> known STI: it is described in the Old Testament.</div>
+<div class="fig"><svg viewBox="0 0 640 150" role="img" aria-label="HIV stages by T-cell count"><g font-size="13.5" fill="currentColor"><text x="10" y="18" font-weight="700">HIV stages by T-cell count <tspan font-weight="400" font-size="12">(18-19)</tspan></text><rect x="10" y="30" width="155" height="36" fill="#2f9e44"/><rect x="165" y="30" width="155" height="36" fill="#94d82d"/><rect x="320" y="30" width="155" height="36" fill="#f59f00"/><rect x="475" y="30" width="155" height="36" fill="#c92a2a"/><g fill="#fff" font-weight="700"><text x="20" y="53">Stage 0</text><text x="175" y="53" fill="#222">Stage 1</text><text x="330" y="53">Stage 2</text><text x="485" y="53">Stage 3 = AIDS</text></g><text x="10" y="88">~1,000 (normal)</text><text x="165" y="88">over 500</text><text x="320" y="88">200–499</text><text x="475" y="88">below 200</text><text x="10" y="106" font-size="12">antibodies form 2–8 wk</text><text x="165" y="106" font-size="12">may have no symptoms</text></g></svg></div>
+<h3>Part 3: HIV details <span class="s">slides 12–25</span></h3>
+<div class="grid">
+<div class="card"><h4>Spread <span class="s">14–16</span></h4><p>Through body fluids (semen, blood, maybe vaginal and cervical fluid), in 4 ways: intercourse, contaminated blood, needles, mother to baby. Highest risk: <b>receptive anal sex</b>. Men in 2016: 83% men who have sex with men. Women: 87% heterosexual contact.</p></div>
+<div class="card"><h4>Virus <span class="s">17</span></h4><p>A <b>retrovirus</b>. It invades CD4+ <b>T cells</b> and destroys them as it reproduces, which opens the door to opportunistic diseases.</p></div>
+<div class="card"><h4>Testing <span class="s">20</span></h4><p>Antibody tests: "window period" of about 30 days. Antigen + antibody tests: about 18 days. Lab tests are more accurate than home tests.</p></div>
+<div class="card"><h4>Treatment <span class="s">21–25</span></h4><p>No cure. AZT and protease inhibitors, now combined as <b>ART</b> (a "cocktail"), can bring the viral load to "undetectable". <b>PrEP</b> = antiretrovirals taken by HIV-negative people at high risk. Nonprogressors exist. Two copies of a <b>CCR5</b> gene mutation mean resistance.</p></div>
+</div>
+<div class="bk"><b>HIV prevention</b>: used consistently, <b>condoms are 80–95% effective</b> against HIV in vaginal and anal sex. <b>PrEP</b> (pre-exposure) or <b>PEP</b> (post-exposure prophylaxis) protects people at high risk. If the HIV-positive partner is on <b>ART</b>, the lower viral load makes passing it on much less likely. Risk is highest with unprotected anal sex. A <b>combination</b> of safer-sex practices works best. <span class="s">eBook p. 425</span></div>
+<div class="card"><h4>Protecting yourself <span class="s">18-34</span></h4><p>Monogamy with an uninfected partner or abstinence. Condoms (diaphragm and female condom give some protection). <b>Wash and inspect genitals</b> before sex. <b>Urinate before and after</b>. Get early diagnosis and tell partners.</p></div>
+<div class="bk"><b>Protecting yourself</b> also includes <b>inspecting your partner's genitals</b> (a chancre, wart, blister or discharge means stop or talk first) and getting a <b>complete battery of STI tests</b>, the only real way to know, because chlamydia, herpes and HPV are often symptomless. Standard panels usually skip herpes and HPV. <b>Lubricant is not on the list</b> as STI protection; it only comes up as a way to make condoms more comfortable. Stopping a condom from being used, or taking it off without consent ("stealthing"), is <b>condom use resistance</b>, and stealthing is a form of sexual assault. <span class="s">eBook p. 434–435</span></div>
+<div class="bk"><b>Candida (yeast infection, moniliasis)</b>: a form of vaginitis caused by the <b>yeast fungus <i>Candida</i></b>, which is normally in the vagina. It overgrows when the balance (pH) is disturbed by long-term <b>birth control pills</b>, <b>menstruation</b>, <b>diabetes</b> or prediabetes, <b>pregnancy</b>, or long-term <b>antibiotics</b> (e.g., tetracycline). The book says it's <b>not an STI</b> (sex isn't how you get it), but intercourse can make it worse. <b>Symptom</b>: thick, white, <b>curdlike discharge</b> and extreme itching. <b>Treatment</b>: miconazole or clotrimazole (over the counter), or fluconazole (single-dose prescription). A pregnant woman can pass it to her baby at birth as <b>thrush</b>; thrush can also come from oral-genital sex. <span class="s">eBook p. 435–436</span></div>
+<div class="bk"><b>Preventing vaginitis</b>: wash and dry the vulva carefully, skip feminine deodorant sprays, wear <b>cotton</b> underwear, avoid pants that are tight in the crotch, wipe <b>front to back</b>, and never go straight from anal to vaginal intercourse. <span class="s">eBook p. 435</span></div>
+<div class="fl">Slide 18-31 says "asympotomatic" (typo). Slide 18-8 says Gardasil is "three shots over 6 months". <span class="out" style="display:block;margin-top:6px">Current CDC guidance is 2 shots for people who start before age 15. Answer with what the slide says if the exam asks.</span></div>
+<h3>Try it</h3>
+<details><summary>Most common STI in the U.S.?</summary><div>HPV <span class="s">18-7</span></div></details>
+<details><summary>Which STI is the oldest known?</summary><div>Gonorrhea, described in the Old Testament (eBook)</div></details>
+<details><summary>Painless ulcer with a hard, raised edge?</summary><div>Chancre: primary-stage syphilis <span class="s">18-28</span></div></details>
+<details><summary>Chlamydia does NOT respond to which drug?</summary><div>Penicillin. Use azithromycin or doxycycline <span class="s">18-3</span></div></details>
+<details><summary>Which is NOT on the list of ways to reduce STI risk: washing genitals, urinating before and after, complete STI testing, using lubricant?</summary><div>Using lubricant (eBook p. 434–435)</div></details>
+<details><summary>T-cell count that defines AIDS?</summary><div>Below 200 <span class="s">18-19</span></div></details>
+<details><summary>Which STI causes microcephaly when passed to a fetus?</summary><div>Zika <span class="s">18-32</span></div></details>
+<details><summary>Frothy white or yellow discharge with an odor, caused by a protozoan?</summary><div>Trichomoniasis <span class="s">18-31</span></div></details>
+</section>
+
+<section class="view" id="ch19">
+<h2>Ch 19 · Ethics, religion and sexuality</h2>
+<h3>Part 1: Basic concepts <span class="s">slides 2–5, 11</span></h3>
+<div class="fig"><svg viewBox="0 0 640 210" role="img" aria-label="Three ethics spectrums"><g font-size="14" fill="currentColor"><g stroke="#0b7285" stroke-width="3"><line x1="150" y1="36" x2="490" y2="36"/><line x1="150" y1="106" x2="490" y2="106"/><line x1="150" y1="176" x2="490" y2="176"/></g><g font-weight="700"><text x="10" y="41">Asceticism</text><text x="500" y="41">Hedonism</text><text x="10" y="111">Legalism</text><text x="500" y="111">Situationism</text><text x="10" y="181">Moralism</text><text x="500" y="181">Pluralism</text></g><g font-size="12" fill="#868e96"><text x="10" y="60">discipline; sex neutral at best</text><text x="430" y="60">maximize pleasure</text><text x="10" y="130">know the rules, obey them</text><text x="430" y="130">judge each situation</text><text x="10" y="200">strict rules make people good</text><text x="420" y="200">truth from clashing views</text></g><text x="230" y="26" font-size="12">Old Morality ←</text><text x="330" y="26" font-size="12">→ New Morality</text></g></svg></div>
+<div class="an">Legalism is a rulebook. Situationism is "it depends". The <b>Old Morality</b> sits on the left side of every line (ascetic, legalistic, rule-bound) and the <b>New Morality</b> on the right (situational, leaning hedonistic).</div>
+<p><b>Ethics</b>: a system of moral principles for telling right from wrong. "Moral" is often used the same way. It is <i>not</i> "the assumption that there are no absolute rules" (that's situationism). Religion supplies the rules and the <b>sanctions</b> (rewards and punishments) <span class="s">2–3</span>.</p>
+<h3>Part 2: Traditions <span class="s">slides 6–10</span></h3>
+<table class="stack"><thead><tr><th>Tradition</th><th>View of sex</th></tr></thead><tbody>
+<tr><td><b>Christianity</b></td><td>The only major religion that <b>insists on monogamy</b>. Its sex-negativity comes from Stoicism and Neo-Platonism. <b>Celibacy</b> for monks and hermits</td></tr>
+<tr><td><b>Humanism</b></td><td>Not religious: ethics from human experience and reason. Realistic, tolerant, condemns exploitation</td></tr>
+<tr><td><b>Islam</b></td><td>Values sexuality <b>very positively</b>. Allows polygamy and concubinage. Sex outside these is a sin. <b>Encourages contraception</b>. Four genders</td></tr>
+<tr><td><b>Hinduism</b></td><td>Four goals: <b>Kama</b> (pleasure), Artha (success), Dharma (moral life), Moksha (liberation). The Kama Sutra shows a positive view</td></tr>
+<tr><td><b>Buddhism</b></td><td>Theravada: strict non-indulgence. Mahayana: love of others. Tantric: sexual union = unity of shakti (female) and shiva (male) energy</td></tr>
+</tbody></table>
+<div class="cl">Ch 19 and 20 are light on the exam: maybe one question on <b>Title IX</b> and one on <b>sodomy</b>. Don't spend much time on the traditions below.</div>
+<h3>Part 2b: The traditions the slides skip <span class="s">eBook p. 441–446</span></h3>
+<div class="grid">
+<div class="bk"><b>Classical Greek philosophy</b> (5th–4th century BCE: Socrates, Plato, Aristotle). <b>Virtue comes from wisdom</b>, so violent passions should be avoided. Greek culture didn't call sex evil, but the philosophers developed a kind of asceticism. <b>Platonic love</b> = intellectual, sexless affection. <b>Pederasty</b> = an idealized relationship between an older man and a younger one, with the older man as teacher and role model.</div>
+<div class="bk"><b>Epicurus and the Stoics.</b> Epicurus taught that life's goal is <b>ataraxia</b>, a tranquil state between pleasure and pain where emotion doesn't touch the mind. The Stoics valued detachment and saw sex as less important than wisdom and virtue. <b>Stoicism shaped St. Augustine</b>, making it a main source of sex-negativity in Western religion.</div>
+<div class="bk"><b>Judaism (Hebrew Bible).</b> Sexuality is <b>fundamentally positive</b>, a gift from God, and male/female difference is part of creation, <b>not an aberration</b>. Legalistic but <b>not ascetic</b>. <b>Three themes</b>: (1) sex is a deep <b>relationship</b> ("to know"), (2) sex can't be separated from its <b>social consequences</b>, (3) sexual behavior is part of <b>national and religious loyalty</b> (rules against Canaanite fertility-cult practices). Polygyny and concubinage were allowed. The <b>Song of Songs</b> celebrates sexual romance with no mention of children. The Talmud recognizes <b>six genders</b> (male, female, androgynos, tumtum, ay'lonit, saris); androgynos and tumtum would now be called intersex.</div>
+<div class="bk"><b>Early Christianity.</b> Grew up in a world of <b>dualism</b>: body and spirit are opposed, and the goal is to rise above the physical. <b>Insisting on monogamy</b> was a step toward equality between men and women, and Jesus opposed divorce. Jesus said almost nothing about sex. St. Paul was surprisingly positive ("better to marry than to burn"). The tradition's <b>sex-negativity comes from Stoicism and Neo-Platonism, not the Bible</b>.</div>
+<div class="bk"><b>St. Augustine</b> (354–430): sex is tainted by <b>concupiscence</b> (lust), so even sex in marriage is sinful. Monks and hermits practiced self-denial, and <b>celibacy</b> was required of Western clergy from the 12th century.</div>
+<div class="bk"><b>St. Thomas Aquinas</b> (1225–1274), <i>Summa Theologica</i>: the <b>natural-law</b> approach. What is natural is good, and sex is for procreation, so all <b>nonprocreative sex is sinful</b> (masturbation, homosexuality, bestiality). It's still the basis of Catholic moral theology.</div>
+<div class="bk"><b>Protestants.</b> Dropped clerical celibacy and valued marriage. Luther married a former nun but called marriage a "hospital for the sick". Stressed <b>individual conscience</b>. The <b>Puritans</b> emphasized original sin and used civil law to regulate morals. What people call "Puritan" rigidity is more accurately <b>Victorian</b>.</div>
+<div class="bk"><b>Current trends.</b> The <b>Old Morality</b> consensus broke down in the 20th century because of historical-critical study of the Bible, the behavioral sciences, and technology (reliable contraception). <b>Humanism</b>: values from human experience and reason, centered on self-awareness, avoiding pain, meeting human needs and the common good. Distrusts legalism and condemns exploitation.</div>
+</div>
+<h3>Part 3: Contemporary issues <span class="s">slides 12–18</span></h3>
+<ul><li><b>Fornication</b>: sex by unmarried people. <b>Adultery</b>: a married person having sex with someone other than their spouse <span class="s">12</span></li><li><b>Contraception</b>: Catholics oppose "artificial" methods. Jews and most Protestants favor family planning <span class="s">13</span></li><li><b>Homosexuality</b>: rejectionist position, "love the sinner, hate the sin", full acceptance (Episcopal, Quakers, Unitarians, Metropolitan Community Church). Biggest debates: ordination and gay marriage <span class="s">14–15</span></li><li>Old Morality: you always know where you stand, and it shows humans are more than the body. New Morality: affirms the body but can leave people undisciplined. <b>Middle ground</b>: principles grounded in current medical, psychological and social knowledge <span class="s">16–18</span></li></ul>
+<h3>Try it</h3>
+<details><summary>Jamie skips work hungover and still goes to the party for "the best weed". Her approach?</summary><div>Hedonistic <span class="s">19-4</span></div></details>
+<details><summary>Which view says truth comes from the clash of perspectives?</summary><div>Pluralism <span class="s">19-11</span></div></details>
+<details><summary>In Islamic law, contraception is ___.</summary><div>Encouraged <span class="s">19-8</span></div></details>
+<details><summary>Ascetics view sex as ___.</summary><div>Neutral at best (evil at worst) <span class="s">19-4</span></div></details>
+<details><summary>Which major religion is distinctive in insisting on monogamy?</summary><div>Christianity <span class="s">19-6</span></div></details>
+</section>
+
+<section class="view" id="ch20">
+<h2>Ch 20 · Sex and the law</h2>
+<h3>Part 1: Kinds of sex laws <span class="s">slides 2–6</span></h3>
+<div class="grid">
+<div class="card"><h4>Exploitation and force <span class="s">2</span></h4><p>Rape ("penetration, no matter how slight… without consent"; usually 1st or 2nd degree), <b>statutory rape</b> (carnal knowledge of a juvenile, banned in all states), <b>incest</b> (all states).</p></div>
+<div class="card"><h4>Consensual acts made criminal <span class="s">3</span></h4><p>Fornication, cohabitation, adultery. <b>Sodomy</b> (oral and anal sex): these laws were invalidated by the Supreme Court in 2003 (<i>Lawrence v. Texas</i>, HW).</p></div>
+<div class="card"><h4>Crimes against good taste <span class="s">4</span></h4><p>Exhibitionism (indecent exposure), voyeurism, solicitation, disorderly conduct, "general lewdness". Vague laws. Birth control and sodomy are <b>not</b> in this group.</p></div>
+<div class="card"><h4>Crimes against reproduction <span class="s">5</span></h4><p>Judeo-Christian tradition: anything that blocks reproduction is a sin (homosexuality, sodomy, birth control). Abortion and contraception bans were overturned by the Supreme Court (1973).</p></div>
+<div class="card"><h4>Commercial sex <span class="s">6</span></h4><p>Prostitution is illegal everywhere except <b>Nevada</b>. Obscenity: the problem is <b>defining</b> what's obscene.</p></div>
+<div class="card"><h4>Discrimination <span class="s">7</span></h4><p>"Good character" clauses in licensing, military exclusion, marriage denied until 2015 (<i>Obergefell v. Hodges</i>).</p></div>
+</div>
+<div class="an">Sort any law by asking "who is hurt?" Someone forced = exploitation. Two consenting adults = criminal consensual act, often called a <b>victimless crime</b> (HW). Someone offended = good taste. A pregnancy prevented = reproduction. Money changing hands = commercial sex.</div>
+<h3>Part 2: Enforcement and reform <span class="s">slides 8–10</span></h3>
+<ul><li>90% of prostitution arrests are of <b>workers, not clients</b>. 50–80% are minority women, even though most workers are White. Entrapment hurts respect for the law <span class="s">8</span></li><li><i>Roe v. Wade</i> (1973) has been under attack. The pro-life movement uses 6 strategies: funding limits (e.g. <b>Hyde Amendment</b>, HW), parental consent, Human Life Amendment, partial-birth ban, disruptive action, crisis pregnancy centers <span class="s">9</span></li><li>The Model Penal Code recommended <b>decriminalizing</b> many sexual behaviors (HW)</li><li>Sex offender registry: NJ State Police site and the National Sex Offender database <span class="s">10</span></li></ul>
+<div class="bk"><b>Obscenity, <i>Miller v. California</i> (1973)</b>: material is obscene if (a) an average person using <b>contemporary community standards</b> finds it appeals to prurient interest, (b) it shows sexual conduct in a patently offensive way, and (c) taken as a whole it lacks serious literary, artistic, political or scientific value. The problem is that "community standards" vary from town to town. <b><i>New York v. Ferber</i> (1982)</b>: child pornography is <b>not protected</b> by the Constitution, obscene or not. <span class="s">eBook p. 476–477</span></div>
+<div class="bk"><b><i>Planned Parenthood v. Casey</i> (1992)</b>: states may require <b>parental consent</b> for unmarried girls under 18 seeking abortions, but the Court struck down requiring married women to notify their husbands. <span class="s">eBook p. 479</span></div>
+<div class="bk"><b>Crimes of exploitation and force.</b> The FBI rape definition applies to <b>all people, regardless of gender</b>. Many states use <b>sexual assault</b>, a broader term that also covers nonpenetrative acts like nonconsensual groping. Spousal rape is a crime in <b>all 50 states</b>. <b>Statutory rape</b>: the age of consent ranges from <b>16 to 18</b> depending on the state. Child sexual abuse laws cover children under 18. <b>Criminal consensual acts</b> (fornication, cohabitation, adultery) are justified as preventing illegitimacy, preserving the family, protecting public health and enforcing morality. As of 2025 a few states still had fornication laws, but they can't be enforced after <i>Lawrence v. Texas</i>. <b>Adultery</b> is a crime in 21 states. <b>Sodomy</b>: in 1986, 24 states banned it, defined as "crimes against nature" or specific acts (penis–anus, mouth–penis, mouth–vulva). In 2003 the Supreme Court ruled these laws an <b>unconstitutional invasion of privacy</b> (<i>Lawrence v. Texas</i>). Interracial marriage bans ended with <i>Loving v. Virginia</i> (1967). <span class="s">eBook p. 465–467</span></div>
+<div class="bk"><b>Victimless crimes</b>: if an act does no legal harm to anyone and has no clear victim, it can't reasonably be called a crime. Sex between consenting adults harms no one, so criminalizing it only "protects public morals". Crimes with no clear victim make up over half of U.S. court cases. Between 1985 and 2005 many countries repealed adultery and sodomy laws while expanding rape and child-abuse laws: a shift from protecting the family to protecting the individual. <span class="s">eBook p. 475</span></div>
+<div class="bk"><b>Why there are sex laws.</b> (1) <b>Religion</b>: Judeo-Christian morality led to laws against nonprocreative sex (same-gender acts, bestiality, contraception), using the law to "make people good". U.S. law comes from English law, where church and state were tightly linked. The <b>U.S. Constitution separates church and state</b> because the Framers wanted to <b>throw off the shackles of the Old World</b>. So laws that rest on a religious tradition for their authority <b>violate the separation of church and state</b>, and Americans no longer agree on which morals should be law anyway. (2) <b>Anthony Comstock</b>: the <b>Comstock Laws (1873)</b> made it a crime to mail "obscene, lewd or lascivious" material, including anything about contraception, abortion or preventing VD. "Comstockery" = censorship of sexual material. The laws were never fully repealed, and after <i>Dobbs</i> there was concern they could be enforced again. (3) <b>Sexism</b>: the history of sex laws is largely the history of the <b>double standard</b>, with women treated as men's property. <span class="s">eBook, "Why Are There Sex Laws?"</span></div>
+<div class="bk"><b>Prostitution law</b>: illegal everywhere in the U.S. except <b>five Nevada counties</b>. Usually a <b>misdemeanor</b> (fine or jail), but related acts like solicitation, <b>pandering</b> (pimping), renting space for sex work and luring minors are <b>felonies</b> in most states. Clients can get the same penalty but are <b>rarely charged</b>; even in Chicago only 20% of arrests are of clients. <b>Obscenity</b>: selling or showing "obscene" material is a crime, but deciding what counts as obscene without violating the <b>First Amendment</b> (free speech) has no good answer yet. Obscenity laws have two goals: prevent the <b>corruption of morals</b>, and stop people from <b>profiting</b> from such material. <span class="s">eBook, Sex and the Law chapter</span></div>
+<div class="fl">Slide 20-10 says "Meghan's Law". New Jersey's law is spelled <b>Megan's</b> Law. Slide 20-7 says "Still 29 states with discriminatory laws n the books", which has a typo and no source. Slide 20-8 is "Sex-Law Enforcement 2", so part 1 is missing.</div>
+<div class="out">Slide 20-9 describes <i>Roe v. Wade</i> as "under attack". In 2022 the Supreme Court overturned <i>Roe</i> in <i>Dobbs v. Jackson</i>. Answer exam questions using the slide's framing, but know this has changed.</div>
+<h3>Try it</h3>
+<details><summary>What is statutory rape?</summary><div>Carnal knowledge of a juvenile <span class="s">20-2</span></div></details>
+<details><summary>All are "crimes against good taste" EXCEPT: birth control, exhibitionism, voyeurism, solicitation.</summary><div>Birth control <span class="s">20-4</span></div></details>
+<details><summary>Which case set today's test for obscenity ("contemporary community standards")?</summary><div><i>Miller v. California</i> (1973) (eBook)</div></details>
+<details><summary>A sex act that does no legal harm to anyone should be considered a ___.</summary><div>Victimless crime</div></details>
+<details><summary>The only state where prostitution is legal (in some counties)?</summary><div>Nevada <span class="s">20-6</span></div></details>
+<details><summary>Which case extended privacy to consensual sex at home?</summary><div><i>Lawrence v. Texas</i> (2003) <span class="s">20-3</span></div></details>
+</section>
+</main>
+
+<script>
+{
+const V=[['overview','Overview'],['topics','Exam topics'],['review','Review'],['kahoot','Kahoot'],['ch14','Ch 14'],['ch15','Ch 15'],['ch16','Ch 16'],['ch17','Ch 17'],['ch18','Ch 18'],['ch19','Ch 19'],['ch20','Ch 20']];
+const nav=document.getElementById('nav');
+nav.innerHTML=V.map(([id,t])=>`<a href="#${id}" data-v="${id}">${t}</a>`).join('');
+const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function show(){let h=location.hash.slice(1);if(!V.some(v=>v[0]==h))h=ls.get('p325view','overview');if(!V.some(v=>v[0]==h))h='overview';
+document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==h));nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.v==h));ls.set('p325view',h);const a=nav.querySelector('a.on');if(a)a.scrollIntoView({block:'nearest',inline:'center'});window.scrollTo(0,0)}
+addEventListener('hashchange',show);show();
+
+const HW=[['14','Ch 14 HW','26'],['15','Ch 15 HW','23'],['16','Ch 16 HW','21'],['17','Ch 17 HW','25'],['18','Ch 18 HW','31'],['19','Ch 19 HW','24'],['20','Ch 20 HW','20']];
+document.getElementById('hwmap').innerHTML=HW.map(r=>`<tr><td><a href="#ch${r[0]}">Ch ${r[0]}</a></td><td>${r[1]} (${r[2]} Qs)</td></tr>`).join('');
+
+
+// bank: [ch, question, correct, ...wrong]
+const B=[
+[14,'Which approach to defining abnormality acknowledges the problem of culture dependence?','sociological approach','medical approach','statistical definition','psychological approach'],
+[14,'How does the DSM-5-TR describe atypical sexual interests like fetishism, voyeurism and transvestism?','paraphilia','perversion','sexual deviance','kink'],
+[14,'Which would be LEAST likely to be the subject of a fetish?','an ex-partner','lingerie','women\'s shoes','leather clothing'],
+[14,'A fetishistic disorder is characterized by','distress or impairment in daily functioning','a fetish for another person','decreased sexual desire','public acknowledgment of a fetish'],
+[14,'A man who dresses in women\'s clothing, usually in a playful, flamboyant way as part of a performance, is a','drag queen','voyeur','sadist','female impersonator'],
+[14,'Cross-dressing is','more commonly practiced by men','practiced by an equal percentage of men and women','very rare among men','more commonly practiced by women'],
+[14,'Which BDSM style involves the consensual exchange of power so one person controls the other?','D-S','T-P-E','S-M','B-D'],
+[14,'BDSM sexual activities are characterized by','scripted activity','violence','spontaneity','nonconsensual sex'],
+[14,'According to one psychological theory, the masochist is motivated by a desire to escape from','self-awareness','bullying','reality','pain'],
+[14,'The "puppy play" lifestyle described by Nathan and Xena','All answer choices are correct','is associated with BDSM only','is consensual only','forms a bond between the two only'],
+[14,'The puppy-play couple has attracted ___ attention and comments from others.','mostly negative','mixed','very little'],
+[14,'In what type of paraphilia do "peeping toms" participate?','voyeurism','zoophilia','Internet sex','exhibitionism'],
+[14,'Which statement about voyeurism is FALSE?','It is never "normal" to be aroused by watching someone else undress.','Most research has been done only on people arrested or in treatment.','Watching someone strip at a strip club is a form of voyeurism.','Voyeurism is a strong example of the normal–abnormal continuum.'],
+[14,'An excessive, insatiable sex drive is referred to as','hypersexuality','asexuality','graysexuality','pansexuality'],
+[14,'A condition in men where an extraordinarily high sex drive overshadows all other concerns is','satyriasis','frotteurism','nymphomania','paraphilia'],
+[14,'The Internet is thought to be especially likely to lead to compulsive behavior because of','accessibility, anonymity, and affordability','addiction, accessibility, and affordability','affordability, accessibility, and approachability','anonymity, addiction, and accessibility'],
+[14,'Which is a solitary-arousal online sexual activity?','watching others engage in sex on a webcam','joining an online kink community','looking for sex information online','having your avatar engage in sexual activity with another avatar'],
+[14,'Ranjit has his partner place a pillow over his face near orgasm. This is','asphyxiophilia','masochism','sexual sadism'],
+[14,'Men who identified themselves as "zoophiles"','All answer choices are correct','said only that this identity included concern for the animal\'s welfare','only viewed themselves as better than "bestialists"','only cited affection and pleasurable sex as reasons'],
+[14,'An example of secondary prevention of a problematic sexual variation is','diagnosing and treating a problem as early as possible','identifying childhood factors to prevent problems from developing','teaching people how to cope with stress'],
+[14,'In ___ prevention, health workers head off problems before they even develop.','primary','tertiary','secondary'],
+[14,'Which is based on the idea that treating underlying depression or OCD will take care of a paraphilic disorder?','SSRI antidepressants','hormonal treatment','12-step programs','cognitive-behavioral therapy'],
+[14,'Hormonal treatments for sexual variations seek to','reduce sexual desire','influence psychological functioning','eradicate compulsive behaviors','motivate behavior change'],
+[14,'Unconventional sexual behavior that causes distress or harm to self or others is','paraphilic disorder','asphyxiophilia','fetish'],
+[14,'Which statement about fetishism is true?','Fetishism is considered a paraphilia by the DSM-5-TR.','The object of most fetishes is someone the person views as unobtainable.','Fetishism generally develops later in life.'],
+[14,'Which is NOT considered a form of cross-dressing?','voyeurism','drag','transvestism','female impersonation'],
+[15,'According to the FBI, ___ is one of the most underreported crimes.','forcible rape','arson','murder','incest'],
+[15,'Research has found an association between partner rape and','intimate partner violence','poor communication','adultery','incest'],
+[15,'Which best characterizes the victim-precipitated view of rape?','"She asked for it."','psychological deviance','gender inequality','social disorganization'],
+[15,'Which is a rapist LEAST likely to have?','empathy','friends who condone forced sex','poor inhibition','aggressive impulses'],
+[15,'All are types of rape prevention programs in colleges EXCEPT','drug-based programs','awareness-based programs','skills-based programs','social-norms based programs'],
+[15,'Sexual solicitation on the Internet can be a component of','child sexual abuse','larceny','incest','arson'],
+[15,'The typical definition of rape in many states includes','nonconsensual oral, anal, or vaginal penetration, by force, threat of force, or when the victim cannot consent','only nonconsensual vaginal penetration by force or threat','only vaginal penetration at knifepoint or gunpoint','only nonconsensual oral and anal penetration by force'],
+[15,'Long-term psychological distress after a terrifying, uncontrollable event like rape is','posttraumatic stress disorder','pedophilia','major depressive disorder','agoraphobia'],
+[15,'Which view supports the idea that rape is a product of the eroticization of violence?','feminist','social disorganization','victim-precipitated rape','psychopathology of rapists'],
+[15,'Campus activist Tei Street contends a significant factor in rape is','the way men and women are socialized and relate to one another in our culture','a biological need for sex on the part of many males','an increase in sexually provocative clothing for women','the failure to lock doors'],
+[15,'An example of having to consider the possibility of assault is when','All answer choices are correct','choosing an apartment only','deciding where to park a car only','answering the phone at night only'],
+[15,'Tei Street: rape and murder are natural by-products when one person ___ another.','objectifies','feels unrequited love for','misunderstands','has hatred for'],
+[15,'Michael Scarce: males socialized to view sex as ___ contribute to a rape culture.','competition','physically satisfying','unpredictable','loving'],
+[15,'Columbia University','was the subject of a federal investigation of Title IX violations','never received an official report of the assault','failed to investigate the case','has had no sexual assaults on campus'],
+[15,'Emma Sulkowicz carried a mattress for all of these reasons EXCEPT','as a symbol of oppression','in protest','as part of her senior thesis','as a symbol of her burden'],
+[15,'Which statement about child sexual abuse is FALSE?','Child sexual abuse by strangers is common.','The great majority of perpetrators are men.','Most perpetrators are family friends and relatives.','Girls, more often than boys, are the victims.'],
+[15,'Jim has been forcing his stepsister to perform oral sex on him. This is an example of','incest','sexual solicitation','sexual harassment','rape'],
+[15,'Richie: "If you sleep with me, your promotion is guaranteed." This is','quid pro quo harassment','child abuse','incest','competitive ambivalence'],
+[15,'Which is NOT one of the clusters of stereotypes of women in U.S. culture?','equivalent','traditional','nontraditional','sexy'],
+[15,'Harassment where the man wants to dominate a woman he sees as competition is','hostile harassment','competitive–ambivalent harassment','earnest harassment','paternalistic–ambivalent harassment'],
+[15,'Nadia feels more thankful to be alive since her rape and wants to help survivors. Best explanation?','posttraumatic growth','generalized anxiety','victim spirituality','posttraumatic stress disorder'],
+[15,'Which statement about sexually aggressive men is false?','They are less likely to have a "suspicious schema".','Cognitive restructuring is probably necessary for them.','They are likely to believe women do not communicate honestly.','They tend to misperceive women\'s communications.'],
+[15,'The most frequent inmate suggestion for ending prison sexual violence was','to segregate those who are most vulnerable','to decrease the availability of pornography','to disallow conjugal visits','to provide group counseling to all new inmates'],
+[16,'In which state is prostitution legal in some counties?','Nevada','Hawaii','New York','California'],
+[16,'The contemporary equivalent of brothels is','in-call services','out-call services','streetwalkers','massage parlors'],
+[16,'A man who provides companionship and sex to a woman on a continuing basis for money is a','gigolo','coyote','pimp','hustler'],
+[16,'Out-call services with fashionably dressed workers charging a high rate, from agencies or independent:','escort services','massage parlors','streetwalkers','brothels'],
+[16,'Lower-status sex workers who are the most visible in a community:','streetwalkers','call girls','gigolos','madams'],
+[16,'A madam is a woman who might manage or own a(n)','All answer choices are correct','in-call service only','out-call service only','brothel only'],
+[16,'The recruitment and control of people for exploitation is','sex trafficking','pimping','out-call servicing','prostitution'],
+[16,'Amnesty International based its decriminalization decision on research and evidence from which agency?','the UN (United Nations)','INTERPOL','the CIA','Anti-Slavery International'],
+[16,'Amnesty International\'s policy vote has come "under attack" by','female Hollywood stars','the Helsinki Committee for Human Rights','the American Republican Party','the British Parliament'],
+[16,'Which practice does Amnesty still oppose as "abhorrent in all of its forms"?','human trafficking','physical abuse and assault toward sex workers','sexual acts with children under the age of 12','sex with nonhuman animals'],
+[16,'What legal term refers to that which is foul, disgusting, or lewd?','obscenity','pornography','indecency','erotica'],
+[16,'According to some, the difference between erotica and pornography is that erotica','is not degrading or demeaning to women, men, or children','can only be found on the Internet','appeals only to men','is more foul, disgusting, and lewd'],
+[16,'Which statement about people in Internet sex chat rooms is accurate?','All answer choices are correct','They only engage in graphic descriptions','They only try out a range of identities','They only present themselves however they wish'],
+[16,'Which best explains why some studies find porn harms people but others do not?','the differential susceptibility to media effects model','feminist theory','the multimedia cognitive effects model','sexual script theory'],
+[16,'Which is NOT a reason feminists object to pornography?','Pay for women in pornography is not equal to men\'s pay.','It shows unequal power relationships.','It debases women.','It associates sex with violence toward women.'],
+[16,'A service that sends a sex worker to a location the client specifies:','an out-call service','a hustler service','an in-call service','a massage parlor service'],
+[16,'Which statement about massage parlors and/or strip clubs is generally true?','Both exist on a continuum from high-end to low-end establishments.','Unlike strip clubs, massage parlors are always elegant.','Both are found only in low-end settings.','Both cater only to those with money and high-end tastes.'],
+[16,'Who might put on a masturbation show in an Internet chat room for paying viewers?','camgirl','call girl','streetwalker','pimp'],
+[16,'Who may provide a sex worker food, shelter, clothing and drugs, plus companionship and sex?','pimp','johns','madam','streetwalker'],
+[16,'A male sex worker who sells his services to men:','hustler','streetwalker','stud','gigolo'],
+[16,'In the Western world, risk of HIV for sex workers is','higher in their private sex life than in their sex work','about equal in both','higher in their sex work','almost zero'],
+[17,'Lupita is unable to orgasm and this upsets her. This is an example of','a sexual disorder','an acquired sexual disorder','responsive desire','a discrepancy of sexual desire'],
+[17,'An interest in sexual activity that leads one to seek it out or be receptive is','libido','discrepancy of sexual desire','responsive desire','sexual dysfunction'],
+[17,'Which is NOT an organic factor in sexual disorders?','prior learning','injury','diabetes mellitus','vascular pathology'],
+[17,'Which statement about prescription drugs and sexual functioning is accurate?','Medications for high blood pressure can increase erection problems in men.','Antihistamines can cause too much lubrication.','Very few prescription drugs affect sexual functioning.','All antidepressants have negative sexual side effects.'],
+[17,'Prior learning situations that can cause sexual disorders include','All answer choices are correct','sexual abuse only','being taught sex is dirty only','being punished for sexual activity only'],
+[17,'One partner wants sex much less often than the other. The problem is','a discrepancy of sexual desire','sexual aversion disorder','hypoactive sexual desire','premature ejaculation disorder'],
+[17,'Most common disorder among men who seek sex therapy?','erectile disorder','male orgasmic disorder','dyspareunia','premature ejaculation'],
+[17,'Carlie can orgasm while masturbating but not during intercourse. This is','situational orgasmic disorder','hypoactive sexual desire','female sexual arousal disorder','female orgasmic disorder'],
+[17,'Organic factors that can cause dyspareunia include','All answer choices are correct','disorders of the vaginal entrance only','pelvic disorders only','disorders of the vagina only'],
+[17,'Which statement about marijuana and sexual desire is FALSE?','Chronic marijuana users report increased sexual performance.','There is concern CBD could reduce testes size.','Many respondents report marijuana increases desire.','Research on actual effects is limited.'],
+[17,'Patients and physicians are not likely to discuss sex during cancer care because','All answer choices are correct','physicians lack training only','patients may be ashamed only','the focus is on the cancer only'],
+[17,'A common sexual side effect of cancer treatment is','All answer choices are correct','vaginal dryness only','decreased libido only','decreased ability to reach orgasm only'],
+[17,'A key behavior-therapy technique where the client is gradually led through steps to reduce anxiety:','systematic desensitization','cognitive restructuring','bibliotherapy','relapse prevention'],
+[17,'Cognitive–behavior therapy combines behavior therapy with the','restructuring of negative thought patterns','prescription of drug therapies','setting of goals for sexual performance','teaching of techniques to decrease excitation'],
+[17,'Hypoactive sexual desire affects approximately ___ of premenopausal women.','7 percent','5 percent','25 percent','43 percent'],
+[17,'Silicon Valley tech workers pursue sex therapy for all EXCEPT','an aggressive female presence in work environments','long work hours','male-dominated work environments','a lack of intimacy'],
+[17,'Sex therapists in Silicon Valley report that ___ of clients are from tech.','50 to 90 percent','10 to 20 percent','30 to 40 percent','50 to 80 percent'],
+[17,'Hypoactive sexual desire disorder in women can be successfully treated with','cognitive behavior therapy and mindfulness','neither','CBT but not mindfulness','mindfulness but not CBT'],
+[17,'The disorder that seems somewhat less successfully treated is','acquired orgasmic disorder','premature ejaculation','primary orgasmic dysfunction','vaginismus'],
+[17,'Communication with your partner about sex includes','All answer choices are correct','what you say in bed only','discussions outside of bed only','nonverbal communication only'],
+[17,'To prevent sexual disorders in a relationship, the text recommends','don\'t have sex when you are in a rush or afraid you will be disturbed','avoid talking about sex','constantly evaluate what you are doing','set performance goals'],
+[17,'Which statement about sexual disorders in women is true?','Too little sexual desire is the most common sexual issue reported by women.','Primary orgasmic disorder is more common than situational.','FSAD is diagnosed only by measuring lubrication.','Lubrication problems are rare during and after menopause.'],
+[17,'A spastic contraction of the outer third of the vagina is called','vaginismus','hypoactive dysfunction','dyspareunia','frigidity'],
+[17,'Chronic alcoholism may cause','atrophy of the testes','dry orgasm','satyriasis','All answer choices are correct'],
+[17,'Roberto fears he will "flop" again and leaves the bar early. Which psychological cause?','anxieties','failure of partners to communicate','failure to engage in effective stimulation','cognitive interference'],
+[18,'Most common STI in the United States?','HPV','chlamydia','gonorrhea','herpes'],
+[18,'Which statement about genital herpes is true?','Because it is unpredictable and incurable, herpes has many psychological consequences.','After sores heal, HSV is gone from the body.','Acyclovir cures genital herpes.','Herpes decreases one\'s risk of HIV.'],
+[18,'The STI epidemic disproportionately affects','teens and young adults','those between 30 and 40','those between 50 and 60','older populations'],
+[18,'Which is NOT one of the three infections that account for most STIs in sexually active adolescents?','syphilis','trichomoniasis','chlamydia','HPV'],
+[18,'Which STI doubled in Arizona\'s older adult population between 2012 and 2014?','gonorrhea','HPV','chlamydia','syphilis'],
+[18,'Chlamydia is the result of a ___ infection.','bacterial','fungal','viral','yeast'],
+[18,'The main symptom of chlamydia in men is a','thin, usually clear discharge','thick, milky discharge','small, oozing sore','flat, painless blister'],
+[18,'Which is true about the treatment of chlamydia?','It can be cured with azithromycin or doxycycline.','It cannot be cured.','It can be cured with any antibiotic.','It responds best to penicillin.'],
+[18,'HPV causes','genital warts','vaginitis','genital herpes','AIDS'],
+[18,'The majority of those infected with HPV','are asymptomatic','have the disease for life','are cured by vaccine','break out in warts within 6 weeks'],
+[18,'Which statement about herpes simplex virus is accurate?','It can be spread by oral sex.','It is the most important risk factor for AIDS.','It is not yet widespread.','It causes AIDS.'],
+[18,'An increasingly common STI that causes genital warts is','human papillomavirus','herpes varicella','herpes simplex','hepatitis C'],
+[18,'It is particularly easy to expose someone else to HPV because','many people are asymptomatic','the symptoms are so minor','the warts are so large partners must have seen them','warts are too awkward to discuss'],
+[18,'Genital herpes is caused by','HSV','HIV','HOV','HPV'],
+[18,'A symptom of genital herpes is','painful bumps and blisters on the genitals','an enlarged liver','painless ulcer-like lesions with hard edges','puslike discharge'],
+[18,'The herpes virus','is a chronic disease','results in one outbreak, then immunity','can be cured with antibiotics','can be cured with topical creams'],
+[18,'AIDS stands for','acquired immunodeficiency syndrome','attained immune deficiency syndrome','acquired immunodeficient syndrome','attained immunodeficient syndrome'],
+[18,'As HIV reproduces it destroys ___, so infections can\'t be fought off.','T cells','B cells','L cells','H cells'],
+[18,'Which is NOT true of Truvada (PrEP)?','It is currently illegal to use the drug in Australia.','It is made of medications used by those living with HIV.','It is widely available in the U.S.','It can reduce HIV risk by 90 percent.'],
+[18,'Which disease is also known as "the clap"?','gonorrhea','syphilis','chlamydia','vaginitis'],
+[18,'What caused the resurgence of gonorrhea in the 1970s?','Women were using the pill as their primary contraceptive.','The sexual revolution.','Soldiers patronized prostitutes overseas.','A declining economy forced women into sex work.'],
+[18,'In ___ syphilis, there are no chancre sores and a generalized body rash appears.','secondary-stage','primary-stage','latent','late'],
+[18,'Which statement about the latent stage of syphilis is true?','All answer choices are correct','There are no symptoms during the latent stage only','The bacterium is busy burrowing into body tissues only','After a year or so it is no longer infectious only'],
+[18,'Which action is NOT helpful for reducing the risk of STIs?','Use lubricant','Wash genitals before intercourse','Urinate before and after sexual intercourse','Have a complete battery of tests for STIs'],
+[18,'Viral hepatitis is a disease of the','liver','testes','pancreas','uterus'],
+[18,'The type of viral hepatitis most commonly transmitted sexually:','hepatitis B','hepatitis A','hepatitis C','hepatitis D'],
+[18,'Which is true regarding trichomoniasis?','For women, the symptom is a vaginal discharge with an unpleasant smell.','It is transmitted only through intercourse.','It is treated with the same drugs as other STIs.','Its long-term effects are almost never serious.'],
+[18,'How are pubic lice diagnosed?','by finding lice or eggs attached to pubic hairs','spirochetes in blood work','a urine test','a stool culture'],
+[18,'Besides a latex condom, which device gives women some STI protection?','a diaphragm','an IUD','spermicide','the pill'],
+[18,'To prevent vaginitis, it is important','to wash the vulva carefully and dry it thoroughly','to use a feminine hygiene deodorant spray','not to wash the vulva','to wash but not dry the vulva'],
+[18,'Women should wipe the anus from ___ after a bowel movement.','front to back','back to front','outside to inside','side to side'],
+[19,'Orders of monks and nuns are good examples of institutionalized','asceticism','hedonism','situationism','legalism'],
+[19,'The Greek philosophers believed virtue resulted from','wisdom','pederasty','platonic love','religion'],
+[19,'The Hebrew scriptures are characterized by each of the following EXCEPT','extreme asceticism','high regard for responsible sexuality','a celebration of sexual romance','recognition of six gender categories'],
+[19,'___ is distinctive among major world religions in insisting on monogamy.','Christianity','Humanism','Islam','Hinduism'],
+[19,'The term ethics means all of the following EXCEPT','the assumption that there are no absolute rules','the right or wrong of behaviors','a system of principles established by some group','the morality of a set of actions'],
+[19,'Jamie loves to drink, get stoned and have sex even at the cost of her job. Her approach is best called','hedonistic','ascetic','based on situation ethics','legalistic'],
+[19,'Ascetics are likely to view sex as','neutral at best','the ultimate goal','the ideal pursuit of pleasure','the fulfillment of physical needs'],
+[19,'Ancient Greek idealized relationships between older and younger men are called','pederasty','platonic love','pedophilia','sodomy'],
+[19,'A theme of sexuality in the Judaism of the Hebrew Bible is that','sexual behavior is fundamentally positive','sex is just a biological function','celibacy is superior to marriage','sex should be separated from social consequences'],
+[19,'Which is true about St. Thomas Aquinas?','All answer choices are correct','He was only a source of Catholic moral theology','He only used a "natural law" approach','He only believed nonprocreative sex is sinful'],
+[19,'Which is true regarding classical Islam?','Sexuality is valued very positively.','Celibacy is required of clergy.','Polygyny and concubinage are not allowed.','It is a women-led faith.'],
+[19,'In Islamic law, contraception is','encouraged','permissible only for some','considered a sin','forbidden'],
+[19,'In Hinduism, ___ is the pursuit of pleasure.','Kama','Dharma','Moksha','Artha'],
+[19,'Old Morality, held by those who believe in objectively defined standards, is also known as','moralism','legalism','situationalism','pluralism'],
+[19,'Which view says many points of view should be expressed because truth is found in the clash?','pluralism','moralism','legalism','situationalism'],
+[19,'The Hobby Lobby ruling meant the company could','refuse to cover certain types of birth control in its health insurance','refuse medical care for employees with HIV','refuse to hire LGBTQ employees','refuse LGBTQ customers'],
+[19,'"Religious freedom" laws are written to protect which group, per the author?','Christians','LGBTQ company owners','lawyers','heterosexual company owners'],
+[19,'Which is a concern about developing conception technologies?','All answer choices are correct','"rent wombs" only','carrying a child one won\'t raise only','sex selection only'],
+[19,'Substituting an adult cell\'s genetic material for an egg\'s nucleus is','somatic cell nuclear transfer','recombinant DNA cloning','acquired mutation cloning','therapeutic cloning'],
+[19,'A benefit of the Old Morality style is that','it spells out good and bad and shows the human is more than the body','it evaluates every situation for context','it affirms the physical and sexual side of human nature','it is grounded in current medical and social understanding'],
+[19,'Which describes the Old Morality?','All answer choices are correct','ascetic only','legalistic only','rule-bound only'],
+[19,'Epicurus taught the goal of life was ataraxia, which means','a tranquil state where the mind is unaffected by emotion','a relationship between an older and younger man','a nature religion with ritual magic','sexless affection like friendship'],
+[19,'Which is NOT a theme of sexuality in the Hebrew scriptures?','Human sexual differentiation is an aberration.','Sexual behavior is an aspect of national and religious loyalty.','Sexuality and social consequences go hand in hand.','Sex is part of a deep relationship between two people.'],
+[19,'The notion that body and spirit are opposed and life\'s goal is to transcend the physical:','dualism','pederasty','moralism','celibacy'],
+[20,'A principle behind sex laws in Western culture is','All answer choices are correct','sexism only','protection of society\'s morals only','preservation of family only'],
+[20,'What is statutory rape?','carnal knowledge of a juvenile','intercourse by force or threat','a sexual relationship between blood relatives','penetration while the victim was drunk or drugged'],
+[20,'All are "crimes against good taste" EXCEPT','birth control','exhibitionism','voyeurism','solicitation'],
+[20,'Major problems created by current sex laws include','All answer choices are correct','entrapment only','abuse of authority only','discriminatory arrest practices only'],
+[20,'In countries where Judeo-Christian tradition has been influential,','attempts to regulate morals have been the rule','sex is regarded as a private matter','sexuality is a social, not moral, matter','regulating morals is seen as unnecessary'],
+[20,'Sex laws against fornication were likely enacted to prevent','births to a couple not committed to marriage, or to single moms','same-gender sexuality','contraception','adultery'],
+[20,'Which statement about rape is false?','The FBI definition assumes all rape victims are girls or women.','Penetration, no matter how slight, can be rape.','Rape can occur when the victim cannot consent.','Oral penetration by another\'s sex organ can be rape.'],
+[20,'Which consensual act is criminal under some state laws?','All answer choices are correct','fornication only','cohabitation only','adultery only'],
+[20,'Which is NOT a "crime against good taste"?','sodomy','solicitation','exhibitionism','voyeurism'],
+[20,'Besides prosecution, what can exact a great penalty from an "offender"?','All answer choices are correct','threat of prosecution only','loss of job only','loss of reputation only'],
+[20,'What did the American Law Institute\'s Model Penal Code recommend?','decriminalizing many previously outlawed sexual behaviors','outlawing all sexual behavior','legalizing all sexual behavior','keeping current laws'],
+[20,'In ___, the Supreme Court extended privacy to consensual sexual conduct at home.','Lawrence v. Texas','Eisenstadt v. Baird','Griswold v. Connecticut','Roe v. Wade'],
+[20,'The legal definition of rape','includes cases where the victim is incapable of giving consent','requires emission','is limited to strangers','is vaginal penetration only'],
+[20,'Laws exist against all the following except (sodomy, cohabitation, adultery):','Some or all of these are illegal in some states','sodomy','cohabitation','adultery'],
+[20,'If legislators "legalize" unconventional practices, what is most likely?','Some people will accuse the state of "condoning" them.','More sex crimes will occur.','More hate crimes will target sexual minorities.','More police brutality will occur.'],
+[20,'A key factor in low-income people\'s ability to obtain abortions:','the Hyde Amendment (no Medicaid funds for abortions)','state constitution bans','7-day waiting periods','exorbitant clinic fees'],
+[20,'The problem lawmakers have had regulating obscene material is','how to define obscenity','intense demand','inability to police it','lack of public interest'],
+[20,'The Supreme Court upheld state abortion restrictions in all these ways EXCEPT','forbidding abortions for unmarried rape victims over 18','no abortions in state-owned hospitals','parental consent for minors','banning abortions of viable fetuses'],
+[20,'A sex act that does no legal harm to anyone should be considered','a victimless crime','a statutory crime','moral','legal in all cases'],
+[20,'After 95% of precincts reported, what % voted against Houston\'s nondiscrimination ordinance?','61 percent','25 percent','53 percent','89 percent']];
+let st=ls.get('p325bank',{}),only=false,chF='all';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const order=B.map(b=>shuf(b.slice(2)));
+const isMiss=i=>st[i]==='w';
+function prog(){const chs=[14,15,16,17,18,19,20];let worst=null,wv=-1;
+document.getElementById('prog').innerHTML=chs.map(c=>{const ids=B.map((b,i)=>b[0]==c?i:-1).filter(i=>i>=0);const done=ids.filter(i=>st[i]).length,right=ids.filter(i=>st[i]==='r').length,miss=ids.filter(isMiss).length;if(done&&miss/ids.length>wv){wv=miss/ids.length;worst=c}return `<div><span>Ch ${c}</span><i><b style="width:${Math.round(100*done/ids.length)}%"></b></i><span>${right}/${ids.length}</span></div>`}).join('');
+document.getElementById('weak').textContent=worst?`Weakest chapter so far: Ch ${worst}`:'Answer some cards to see your weakest chapter.'}
+function bank(){const out=[];B.forEach((b,i)=>{if(chF!=='all'&&b[0]!=chF)return;if(only&&!isMiss(i))return;
+const ans=st[i+'a'];out.push(`<div class="q" data-i="${i}"><p><span class="tag">Ch ${b[0]}</span>${esc(b[1])}</p>${order[i].map(c=>{let k='';if(ans!==undefined){if(c===b[2])k=' r';else if(c===ans)k=' w'}return `<button class="ch${k}" data-c="${esc(c)}">${esc(c)}</button>`}).join('')}</div>`)});
+document.getElementById('bank').innerHTML=out.join('')||'<p>Nothing here yet. Turn off the filter or answer more cards.</p>';prog()}
+document.getElementById('filt').innerHTML=['all',14,15,16,17,18,19,20].map(c=>`<button class="btn${c==='all'?' on':''}" data-f="${c}">${c==='all'?'All':'Ch '+c}</button>`).join('');
+document.getElementById('filt').addEventListener('click',e=>{const t=e.target.closest('[data-f]');if(!t)return;chF=t.dataset.f;document.querySelectorAll('#filt .btn').forEach(x=>x.classList.toggle('on',x===t));bank()});
+document.getElementById('onlyMiss').addEventListener('click',e=>{only=!only;e.target.classList.toggle('on',only);bank()});
+document.getElementById('reset').addEventListener('click',()=>{st={};ls.set('p325bank',st);bank()});
+document.getElementById('bank').addEventListener('click',e=>{const t=e.target.closest('.ch');if(!t)return;const i=+t.closest('.q').dataset.i,c=t.dataset.c;
+if(st[i+'a']!==undefined)return;st[i+'a']=c;st[i]=c===B[i][2]?'r':'w';ls.set('p325bank',st);
+const q=t.closest('.q');q.querySelectorAll('.ch').forEach(x=>{if(x.dataset.c===B[i][2])x.classList.add('r');else if(x===t)x.classList.add('w')});prog()});
+bank();
+
+// rape theory sorter
+const SR=[['"She was wearing a short skirt, so she was asking for it."','Victim-precipitated'],['Rape is committed by a psychologically disturbed man.','Psychopathology'],['Boys are raised to see sex as power and conquest.','Feminist'],['Rape rates climbed after a city\'s neighborhoods broke down.','Social disorganization'],['Gender inequality is both the cause and the result of rape.','Feminist'],['Rapists are mentally ill individuals, not typical men.','Psychopathology']];
+let si=0;const TH=['Victim-precipitated','Psychopathology','Feminist','Social disorganization'];
+function srt(){document.getElementById('srtQ').textContent=SR[si][0];document.getElementById('srtF').textContent='';document.getElementById('srtB').innerHTML=TH.map(t=>`<button class="btn" data-t="${t}">${t}</button>`).join('')}
+document.getElementById('srtB').addEventListener('click',e=>{const t=e.target.closest('[data-t]');if(!t)return;const ok=t.dataset.t===SR[si][1];document.getElementById('srtF').textContent=(ok?'Yes! ':'Not quite. It\'s ')+SR[si][1]+'. Tap again for the next one.';t.classList.add('on');si=(si+1)%SR.length;setTimeout(srt,1600)});srt();
+
+// STI table
+const STI=[['Chlamydia','Bacterial','Chlamydia trachomatis','Men: thin clear discharge, mild pain urinating. Women often asymptomatic','Curable: azithromycin or doxycycline (not penicillin). Untreated can cause PID, epididymitis, Reiter\'s','Being researched'],
+['Gonorrhea ("the clap")','Bacterial','Neisseria gonorrhoeae','Men: puslike discharge, burning urination. Women often asymptomatic','Penicillin or tetracycline traditionally, but resistant strains are common. Untreated can cause sterility (men), PID (women)','No'],
+['Syphilis','Bacterial','Treponema pallidum','Painless chancre, then rash, then latent, then organ damage','Not on slides (see box)','No'],
+['HPV','Viral','Human papillomavirus','Most asymptomatic. Cauliflower-like genital warts 3–8 months after exposure','Several treatments. 90% clear within 2 years. Top risk factor for cervical cancer','Yes: Gardasil'],
+['Genital herpes','Viral','HSV-1 / HSV-2','Small painful bumps or blisters 2–3 weeks after infection','No cure. Drugs reduce outbreaks and spread','Being researched'],
+['HIV / AIDS','Viral','HIV (a retrovirus)','Opportunistic diseases as T cells fall','No cure. ART controls it. PrEP prevents it','Being researched'],
+['Hepatitis B','Viral','HBV','Liver disease: cirrhosis, cancer','Antivirals','Yes'],
+['Zika','Viral','ZIKV (also spread by mosquitoes)','Zika fever. Microcephaly in a fetus','Not listed','Not listed'],
+['Trichomoniasis','Parasitic (protozoan)','Trichomonas vaginalis','Frothy white or yellow smelly discharge. Men: none or urethral irritation','Not on slides (see box). Can survive on toilet seats','No'],
+['Pubic lice ("crabs")','Parasitic','Lice on pubic hair','Fierce itching','Nix or Rid (no prescription)','No']];
+let sf='All';
+function sti(){document.querySelector('#stiT tbody').innerHTML=STI.filter(r=>sf==='All'||r[1].startsWith(sf)).map(r=>`<tr>${r.map((c,j)=>j?`<td>${c}</td>`:`<td><b>${c}</b></td>`).join('')}</tr>`).join('')}
+document.getElementById('stiF').innerHTML=['All','Bacterial','Viral','Parasitic'].map(t=>`<button class="btn${t==='All'?' on':''}" data-s="${t}">${t}</button>`).join('');
+document.getElementById('stiF').addEventListener('click',e=>{const t=e.target.closest('[data-s]');if(!t)return;sf=t.dataset.s;document.querySelectorAll('#stiF .btn').forEach(x=>x.classList.toggle('on',x===t));sti()});sti();
+let di=0;const DR=shuf(STI);
+function dr(){document.getElementById('drQ').textContent=DR[di][0];document.getElementById('drF').textContent='';document.getElementById('drB').innerHTML=['Bacterial','Viral','Parasitic'].map(t=>`<button class="btn" data-d="${t}">${t}</button>`).join('')}
+document.getElementById('drB').addEventListener('click',e=>{const t=e.target.closest('[data-d]');if(!t)return;const ok=DR[di][1].startsWith(t.dataset.d);document.getElementById('drF').textContent=(ok?'Right: ':'No, it\'s ')+DR[di][1]+'. '+DR[di][4];t.classList.add('on');di=(di+1)%DR.length;setTimeout(dr,2200)});dr();
+}
+</script>
+</body></html>
